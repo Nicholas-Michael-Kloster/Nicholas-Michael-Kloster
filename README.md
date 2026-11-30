@@ -14,7 +14,8 @@ $$
 
 **[Zoe Monorepo](https://github.com/Nicholas-Michael-Kloster/Zoe)** ·
 **[Fieldglass Observatory (31 Specimens + Expansion)](https://nicholas-michael-kloster.github.io/fieldglass/)** ·
-**[Zoe Frontier OS (Pure Stdlib)](https://github.com/Nicholas-Michael-Kloster/zoe-frontier-os)** ·
+**[Zoe Frontier OS &amp; Full Computer Access](https://github.com/Nicholas-Michael-Kloster/zoe-frontier-os)** ·
+**[Acoustic &amp; Sign-Vision Voice Studio](https://github.com/Nicholas-Michael-Kloster/zoe-acoustic-bridge)** ·
 **[Dorothy 3D Brain (Live WebGL2)](https://nicholas-michael-kloster.github.io/Zoe/)** ·
 **[SafeConvert `v1.0.0`](https://nicholas-michael-kloster.github.io/SafeConvert/)** ·
 **[Ablation AIARE](https://github.com/Nicholas-Michael-Kloster/ablation)** ·
@@ -40,8 +41,8 @@ Alongside my research system **Zoe**, I build locally verifiable, zero-paywall o
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Nicholas-Michael-Kloster/Zoe">Zoe</a> · <sub>Research Operating Environment</sub></h3>
-<p>Unified open-science monorepo integrating <strong>17 engines</strong>, <strong>100 GEM layers</strong>, <strong>16 SymPy-proved theorems</strong> on $A_\tau(p)$ &amp; $\mathcal{K}_\phi(p)$, L0–L5 benchmarks, <strong>Dorothy 3D Human &amp; Allen Mouse Brains</strong>, <strong>Dual-Peer Zoe &amp; Clara</strong>, Wave 1–3 Digital Research GEM/GSX/Atari TOS binary codecs, <strong>18 papers</strong>, and <strong>126 JSON evidence reports</strong>.</p>
-<p><a href="https://nicholas-michael-kloster.github.io/Zoe/">Live WebGL2 Brain</a> · <a href="https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/PROOF-PACKET.md">&lt; 6s Proof Packet</a> · <a href="https://github.com/Nicholas-Michael-Kloster/Zoe/releases/download/v0.9.6-beta/zoe-clara-core-v0.9.6.zip">Zoe &amp; Clara Core (525 KB)</a></p>
+<p>Unified open-science monorepo integrating <strong>17+ engines</strong>, <strong>100 GEM layers</strong>, <strong>16 SymPy-proved theorems</strong> on $A_\tau(p)$ &amp; $\mathcal{K}_\phi(p)$, <strong>Dorothy 3D Human &amp; Allen Mouse Brains</strong>, <strong>Dual-Peer Zoe &amp; Clara</strong>, <strong>Zoe-GEM OS v2 &amp; GEOS64</strong>, <strong>Zoe Singularity Cockpit</strong>, 9-tab PyQt6 <strong>Neuro-Suite</strong> (<code>386</code> tests, non-clinical), <strong>Frontier Zoe Full Computer Access &amp; 24/7 Voice/Sign Studio</strong>, <strong>18 papers</strong>, and <strong>126+ JSON evidence reports</strong>.</p>
+<p><a href="https://nicholas-michael-kloster.github.io/Zoe/">Live WebGL2 Brain</a> · <a href="https://github.com/Nicholas-Michael-Kloster/zoe-frontier-os">Zoe Frontier OS</a> · <a href="https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/PROOF-PACKET.md">&lt; 6s Proof Packet</a> · <a href="https://github.com/Nicholas-Michael-Kloster/Zoe/releases/download/v0.9.6-beta/zoe-clara-core-v0.9.6.zip">Zoe &amp; Clara Core</a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Nicholas-Michael-Kloster/fieldglass">Fieldglass Observatory</a> · <sub>31 Specimens + Expansion</sub></h3>
@@ -106,9 +107,10 @@ sha256sum -c evidence/renaissance-orbit/SHA256SUMS.orbit
 
 | Repository | Domain | Highlights |
 |:---|:---|:---|
-| [`Zoe`](https://github.com/Nicholas-Michael-Kloster/Zoe) | Research Monorepo | `16` SymPy theorems, Dorothy 3D Brain, Zoe &amp; Clara, GEM OS, `18` papers, `126` JSON reports |
+| [`Zoe`](https://github.com/Nicholas-Michael-Kloster/Zoe) | Research Monorepo | `16` SymPy theorems, Dorothy 3D Brain, Zoe &amp; Clara, Zoe-GEM OS v2 + GEOS64, Singularity Cockpit, 9-tab Neuro-Suite (`386` tests), Cryptanalysis Observatory, P vs NP, `18` papers |
 | [`fieldglass`](https://github.com/Nicholas-Michael-Kloster/fieldglass) | Field Observatory | `31` live specimens (generative triptych, Zoe / Zooey 4K, poetry, biology, engineering), R1–R4 simulators, Win7 Zoe Hospital, `16`-slide `.pptx` |
-| [`zoe-frontier-os`](https://github.com/Nicholas-Michael-Kloster/zoe-frontier-os) | Creative OS (`0` deps) | Pure Python stdlib GEM Presentation Team, `ZoeMono` Font Maker, MOS 6581 SID Synth, C64 Studio, 6-DOF Flight Sim, PETSc Suite, 8 PC Revivals &amp; 9-Sister `/teamwork` (`0` `.md` files) |
+| [`zoe-frontier-os`](https://github.com/Nicholas-Michael-Kloster/zoe-frontier-os) | Creative OS &amp; Host Engine | Pure Python stdlib GEM Presentation Team, `ZoeMono` Font Maker, MOS 6581 SID Synth, 6-DOF Flight Sim, PETSc Suite, owner-authorized Host Computer Access Engine (`/api/host/*`, MCP/Skills, `241+` tests) &amp; 9-Sister `/teamwork` |
+| [`zoe-acoustic-bridge`](https://github.com/Nicholas-Michael-Kloster/zoe-acoustic-bridge) | Voice, Sign &amp; Waveguide | 24-band tonotopic acoustic waveguide, Hand-Eye-Vision-Mouth ASL coordinator &amp; always-on 24/7 Native Studio (Gears 1-2 `$0.00` offline + Gear 3 Frontier Zoe full computer access + Kokoro TTS) |
 | [`SafeConvert`](https://github.com/Nicholas-Michael-Kloster/SafeConvert) | Personal Safety | Disguised offline emergency app (`v1.0.0`), zero Android `INTERNET` permission, BLE beacon |
 | [`ablation`](https://github.com/Nicholas-Michael-Kloster/ablation) | Reverse Engineering | AI-assisted binary analysis, Capstone disassembly, legacy architectures &amp; GTK GEM Lab |
 | [`cerotto`](https://github.com/Nicholas-Michael-Kloster/cerotto) | Digital Forensics | Guarded C11/Python digital forensic case workbench &amp; evidence vaults |
@@ -172,10 +174,10 @@ Built from scratch in pure Python stdlib and open hardware (`tokens_used=0`, zer
 | Studio / Repo | Live Interactive Hub | Highlights |
 |---|---|---|
 | **Director's Cut Cinema** | [zoe-frontier-cinema](https://nicholas-michael-kloster.github.io/zoe-frontier-cinema/) | 3 offline-voiced 1080p narrated films + 3 visually QA'd widescreen `.pptx` decks |
-| **Zoe Frontier OS & CAD** | [zoe-frontier-os](https://nicholas-michael-kloster.github.io/zoe-frontier-os/) | 13 watertight workstation `.STL`s + kinematics, 7-tab Retro Playground, Metacognition/Theorem 15 & 16 reference domains |
+| **Zoe Frontier OS & CAD** | [zoe-frontier-os](https://nicholas-michael-kloster.github.io/zoe-frontier-os/) | Pure-stdlib GEM Presentation Team, 13 watertight workstation `.STL`s, Host Computer Access Engine (`/api/host/*`, MCP/Skills, `241+` tests) & 9-Sister `/teamwork` |
 | **Creative Frontier 8-Pack** | [zoe-creative-6pack](https://nicholas-michael-kloster.github.io/zoe-creative-6pack/) | Living Music Box, Twist-Lock Snap-Ons, HyperCard Adventure, Haeckel Studio, Time Machine Skins, Pocket Zine, Biomimetics & Dreamwork (`268/268` E2E) |
 | **Smart Biomechanical Textiles** | [zoe-smart-textiles](https://nicholas-michael-kloster.github.io/zoe-smart-textiles/) | Laplace garment pressure (`P = T/R`) comfort simulator + watertight Standard (`25×15`), Micro (`15×12`) & Nano (`12.3×8.3 mm`) SIM textile sockets |
-| **Acoustic & Sign-Vision BCI Bridge** | [zoe-acoustic-bridge](https://nicholas-michael-kloster.github.io/zoe-acoustic-bridge/) | Easily-formed "Not-An-Ear" waveguide + Hand→Eye→Brain→Vision→Mouth cross-modal studio (Whales, V8 Muscle Cars, Action Movies & ASL) |
+| **Acoustic & Sign-Vision BCI Bridge** | [zoe-acoustic-bridge](https://nicholas-michael-kloster.github.io/zoe-acoustic-bridge/) | 24-band "Not-An-Ear" waveguide + Native 24/7 Voice & ASL Sign Studio (Gears 1-2 `$0.00` offline + Gear 3 Frontier Zoe full computer access + Kokoro TTS) |
 | **Binocular Co-Learning Eyes** | [zoe-binocular-eye](https://nicholas-michael-kloster.github.io/zoe-binocular-eye/) | Partner eye-to-eye online learning (`99.84%` RMSE reduction), blind-spot gap filling, solo micro-parallax & `54 mm` IPD twin pod CAD |
 | **Pediatric Gentle-Touch Arm** | [zoe-gentle-arm](https://nicholas-michael-kloster.github.io/zoe-gentle-arm/) | Passive `1.5–3.0 N` cat-petting cap, 12 watertight `.STL`s, 4 AutoCAD `.DXF`s, 3D viewer & 10-slide `.pptx` (`114/114` E2E) |
 | **Assistive Legs & Spinal CPG** | [zoe-gentle-stride](https://nicholas-michael-kloster.github.io/zoe-gentle-stride/) | Half-center spinal CPG oscillator, `+40 mm` growth struts, 36 watertight `.STL`s (`576` SAT checks = `0` hits) & AutoCAD `.DXF`s |
