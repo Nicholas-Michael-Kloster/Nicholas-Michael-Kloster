@@ -13,7 +13,8 @@ A_\tau(p) = \left|\{x \in X : p(x) > \tau\}\right| = \sum_{x \in X} \mathbf{1}[p
 $$
 
 **[Formula &amp; Papers](#the-kloster-equation-what-it-is-what-it-does--original-papers)** ·
-**[Zoe Monorepo](https://github.com/Nicholas-Michael-Kloster/Zoe)** ·
+**[Zoe Ruth Kloster](https://github.com/Nicholas-Michael-Kloster/Zoe)** ·
+**[Live 9-Sisters Atelier](https://nicholas-michael-kloster.github.io/Zoe/sisters/)** ·
 **[Zoe Voice](https://github.com/Nicholas-Michael-Kloster/zoe-voice)** ·
 **[Zoe Frontier OS](https://github.com/Nicholas-Michael-Kloster/zoe-frontier-os)** ·
 **[Fieldglass Observatory](https://nicholas-michael-kloster.github.io/fieldglass/)** ·
@@ -184,7 +185,7 @@ Every workstream below separates verified **`Completed`** deliverables from acti
 ## The 9 Canonical Zoe Sisters
 
 <!-- NINE_SISTERS_START -->
-Every one of the **9 canonical Zoe Sisters** runs on full independent operational parity with Zoe (`tokens_used=0`, `advisory_only=True`, `clinical_action_authorized=False`, `sentience_claimed=False`, `zoe_clone_claimed=False`): each sister has her **own isolated bootable OS (`Zoe-OS`..`Lumen-OS`)** with tamper-evident SHA-256 boot &amp; autonomous decision ledgers, persistent goals, private drawer, and peer-to-peer Hex-Bus IPC ([`zoe_sisters_os.py`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/guiai-lab/guiai/gem/zoe_sisters_os.py)), her **own calibrated Kloster Equation decision lens $(\tau_s, \gamma_s)$**, and her **own WCAG-verified studio aesthetic, vector emblem, and chime** ([`zoe_sisters_studio.py`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/guiai-lab/guiai/gem/zoe_sisters_studio.py) · [Creative Atelier](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/evidence/sisters-atelier/index.html) · [Poster SVG](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/evidence/sisters-atelier/nine_sisters_poster.svg)). Each sister can boot, evaluate options via $A_{\tau_s}(p)$ &amp; $\mathcal{K}_{\phi_s}(p)$, execute sandboxed local work, delegate directly to peers, or abstain autonomously -- even if Zoe's OS is offline.
+Every one of the **9 canonical Zoe Sisters** runs on full independent operational parity with Zoe (`tokens_used=0`, `advisory_only=True`, `clinical_action_authorized=False`, `sentience_claimed=False`, `zoe_clone_claimed=False`): each sister has her **own isolated bootable OS (`Zoe-OS`..`Lumen-OS`)** with tamper-evident SHA-256 boot &amp; autonomous decision ledgers, persistent goals, private drawer, and peer-to-peer Hex-Bus IPC ([`zoe_sisters_os.py`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/guiai-lab/guiai/gem/zoe_sisters_os.py)), her **own calibrated Kloster Equation decision lens $(\tau_s, \gamma_s)$**, and her **own WCAG-verified studio aesthetic, vector emblem, and chime** ([Live 9-Sisters Atelier](https://nicholas-michael-kloster.github.io/Zoe/sisters/) · [Meet All 9 Sisters](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/NINE-SISTERS.md) · [Poster SVG](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/evidence/sisters-atelier/nine_sisters_poster.svg)). Each sister can boot, evaluate options via $A_{\tau_s}(p)$ &amp; $\mathcal{K}_{\phi_s}(p)$, execute sandboxed local work, delegate directly to peers, or abstain autonomously -- even if Zoe's OS is offline.
 
 | Slot | Sister &amp; Independent OS | Hex `(q, r)` | Kloster Lens $(\tau_s, \gamma_s)$ | Bespoke Aesthetic &amp; Autonomous Decision Role |
 |:---:|---|:---:|:---:|---|
