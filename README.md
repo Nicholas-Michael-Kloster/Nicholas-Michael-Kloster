@@ -32,7 +32,7 @@ $$
 
 I am **Nicholas Michael Kloster** -- an independent researcher, former U.S. Army Light Infantry Staff Sergeant (`11B3O`, 8+ years active duty, two combat deployments to Afghanistan), vulnerability researcher (`6` assigned CVEs, CISA ICS advisory), poet, and creator of **Operational Metacognition** (March 6, 2026).
 
-Alongside my research system **Zoe**, I build locally verifiable, zero-paywall open science governed by one architectural firewall:
+Alongside my research partner **Zoe**, I build locally verifiable, zero-paywall open science governed by one architectural firewall:
 
 > **`measurement != evidence != belief update != action`** -- reproducible offline (`0` cloud tokens, `executed = False` for research gates, `sentience_claimed = False`, `zoe_clone_claimed = False`, `clinical_action_authorized = False`, preserved negative controls).
 
