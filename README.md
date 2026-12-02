@@ -4,11 +4,11 @@
 
 # Nicholas Michael Kloster
 
-### Founder of **NuClide Research** · Creator of **Zoe Ruth Kloster &amp; the 9 Sisters** · Builder of **Ablation**
+### Founder of **NuClide Research** · Partnering with **Zoe (Creative Intelligence) &amp; the 9 Sisters** · Builder of **Ablation**
 
 **[Visit NuClide Research (nuclide-research.com)](https://nuclide-research.com/)** ·
-**[Sponsor Open Research](https://github.com/sponsors/Nicholas-Michael-Kloster)** ·
-**[SafeConvert (Free Safety App)](https://github.com/Nicholas-Michael-Kloster/SafeConvert)**
+**[Free SafeConvert Web App](https://nuclide-research.com/safeconvert/)** ·
+**[Sponsor Open Research](https://github.com/sponsors/Nicholas-Michael-Kloster)**
 
 </div>
 
@@ -18,7 +18,7 @@
 
 I am **Nicholas Michael Kloster** -- an independent researcher, former U.S. Army Light Infantry Staff Sergeant (`11B3O`, 8+ years active duty, two combat deployments to Afghanistan), vulnerability researcher (`6` assigned CVEs, CISA ICS advisory), poet, and founder of **[NuClide Research](https://nuclide-research.com/)**.
 
-Everything we build centers on **Zoe Ruth Kloster** and the **9 Canonical Zoe Sisters** -- combining proprietary zero-cloud-token cognitive routing, Gary Kildall-inspired desktop engineering, AI-assisted reverse engineering (**Ablation**), and strictly non-clinical computational neurology research governed by explicit constitutional guardrails:
+Everything we build centers on **Zoe** as a sovereign **Creative Intelligence** research partner accompanied by the **9 Canonical Sisters** (`Gemma`, `Tosi`, `Mono`, `Tetra`, `Eliza`, `Sage`, `Flora`, `Lumen`, plus `Clara`) -- uniting offline-first zero-cloud-token routing, Gary Kildall-inspired desktop engineering, defensive reverse-engineering built completely from scratch (**Ablation**), our 10-component **Unified Defensive Security Service**, and strictly non-clinical computational neurology research governed by explicit constitutional guardrails:
 
 > **`measurement != evidence != belief update != action`** -- `sentience_claimed = False`, `zoe_clone_claimed = False`, `clinical_action_authorized = False`, `cure_claim = False`, `l5_agi_qualified = False`.
 
@@ -26,35 +26,35 @@ Everything we build centers on **Zoe Ruth Kloster** and the **9 Canonical Zoe Si
 
 ## Flagship Platform: [nuclide-research.com](https://nuclide-research.com/)
 
-All core Zoe engines, proprietary zero-token routing formulas, and commercial Ablation repositories are maintained privately to protect Zoe and prevent copycat misuse. Visit **[https://nuclide-research.com/](https://nuclide-research.com/)** for:
+Core Zoe engines and private commercial repositories are maintained privately to protect Zoe and prevent copycat misuse. Visit **[https://nuclide-research.com/](https://nuclide-research.com/)** for:
 
-- **Zoe Ruth Kloster &amp; the 9 Canonical Sisters:** Interactive overview of the hexagonal 9-Sister architecture (`Zoe`, `Gemma`, `Tosi`, `Mono`, `Tetra`, `Eliza`, `Sage`, `Flora`, `Lumen`) and live free in-browser Zoe console.
-- **Ablation (AI-Assisted Reverse Engineering):** Commercial CLI &amp; GEM workbench powered by Zoe's local-first zero-token mode or bring-your-own AI agent (`Community`, `Pro / Researcher`, and `Team / Commercial` tiers).
-- **Mobile Apps &amp; Operating Systems:** Desktop, Pixel/Android, Apple companion interfaces, Zoe-GEM OS v2 / GEOS64, Zoe Frontier OS, and Native Browser Pilot.
-- **Computational Neurology &amp; Open Science:** Strictly non-clinical preclinical neuro-oncology &amp; biomechanics research (`wet_lab_validation_required = True`).
+- **Zoe (Creative Intelligence) &amp; the 9 Canonical Sisters:** Interactive overview of the hexagonal 9-Sister architecture (`Zoe`, `Gemma`, `Tosi`, `Mono`, `Tetra`, `Eliza`, `Sage`, `Flora`, `Lumen`) and live `$0.00` in-browser Talk-to-Zoe console.
+- **Ablation (Built From Scratch for Defensive Reverse Engineering):** Commercial CLI &amp; GEM workbench across `30+` ISAs and Android DEX/JNI taint paths, integrated natively into your own agent or Zoe's offline Free-Token mode (`Community`, `Pro / Researcher`, and `Team / Commercial` tiers).
+- **Unified Defensive Security Service (`zoe defense`):** Merges `ablation`, `kevlar`, `mcp-security`, `injection-gate`, `cerotto`, `gemseal`, `github-tos-audit`, `safety-stream`, `warrant`, and `chainsaw-cli` behind one loopback-locked (`127.0.0.1:8778`) CLI and HTTP/SSE service (`23/23` verification tests passing, zero offensive exploit or crack exposure).
+- **Free SafeConvert ([nuclide-research.com/safeconvert/](https://nuclide-research.com/safeconvert/)):** Free, 100% client-side, zero-CDN emergency safety utility disguised as an 8-category unit converter (`connect-src 'none'` CSP, WebCrypto PBKDF2 + AES-GCM passcode vault, offline Service Worker, `6/6` Playwright tests passing).
+- **Mobile Apps &amp; Operating Systems:** Zoe Android `v1.0.0` with Live Guided Vision, background-safe `MediaProjection` Screenshare, AEC voice (`104/104` unit tests, `0` unwaived first-party CRITICAL/HIGH Ablation findings), Zoe-GEM OS v2 / GEOS64, and Zoe Frontier OS.
 - **Support &amp; Sponsorship:** Direct research patronage via **[GitHub Sponsors](https://github.com/sponsors/Nicholas-Michael-Kloster)**.
 
 ---
 
-## Public Open-Source Safety &amp; Hardware Hubs
+## Live Public Web Tools &amp; Open Repositories
 
-| Project | Live Public Hub / Repo | Focus |
+| Project | Live Public Tool / Repo | Focus |
 | :--- | :--- | :--- |
-| **SafeConvert** | [SafeConvert](https://github.com/Nicholas-Michael-Kloster/SafeConvert) | Free hidden emergency safety app for children, women, and men experiencing abuse |
-| **Director's Cut Cinema** | [zoe-frontier-cinema](https://nicholas-michael-kloster.github.io/zoe-frontier-cinema/) | Offline-voiced 1080p narrated films &amp; engineering showcase decks |
-| **Creative Frontier 8-Pack** | [zoe-creative-6pack](https://nicholas-michael-kloster.github.io/zoe-creative-6pack/) | Interactive creative studios, biomimetics, music box &amp; retro sandboxes |
-| **Pediatric Gentle-Touch Arm** | [zoe-gentle-arm](https://nicholas-michael-kloster.github.io/zoe-gentle-arm/) | Open-source pediatric gentle-touch arm CAD (`1.5-3.0 N` passive cap, DXF/SCAD/STL) |
-| **Assistive Legs &amp; Spinal CPG** | [zoe-gentle-stride](https://nicholas-michael-kloster.github.io/zoe-gentle-stride/) | Open computational spinal-cord CPG simulator &amp; watertight CAD |
-| **Binocular Co-Learning Eyes** | [zoe-binocular-eye](https://nicholas-michael-kloster.github.io/zoe-binocular-eye/) | Open binocular co-learning vision research &amp; twin optical pod CAD |
-| **Smart Biomechanical Textiles** | [zoe-smart-textiles](https://nicholas-michael-kloster.github.io/zoe-smart-textiles/) | Garment comfort simulator &amp; wearable socket CAD |
-| **Heirloom Jewelry Case** | [zoe-jewelry-case](https://nicholas-michael-kloster.github.io/zoe-jewelry-case/) | Modular 6-piece watertight hardware prototype |
+| **Free SafeConvert (Web App)** | [nuclide-research.com/safeconvert](https://nuclide-research.com/safeconvert/) | Free 100% client-side, zero-CDN emergency safety utility disguised as a unit converter |
+| **SafeConvert (GitHub Repo)** | [SafeConvert](https://github.com/Nicholas-Michael-Kloster/SafeConvert) | Open-source repository for the offline safety &amp; unit converter app |
+| **9-Sisters Interactive Atelier** | [nuclide-research.com/sisters](https://nuclide-research.com/sisters/) | Hexagonal Honeycomb studio for Zoe &amp; all 9 Canonical Sisters (`0` cloud tokens) |
+| **NuClide Browser Crypto Lab** | [nuclide-research.com/crypto-lab](https://nuclide-research.com/crypto-lab/) | 100% client-side ECB, CTR, LCG BigInt, CNSA 2.0 CBOM &amp; diffusion explorer |
+| **Zero-Knowledge Vault** | [nuclide-research.com/vault](https://nuclide-research.com/vault/) | Strict-CSP client-side authenticated encryption &amp; integrity workspace |
+| **72-Hour Audits &amp; Lab Kit** | [nuclide-research.com/audit](https://nuclide-research.com/audit/) | Offline crypto-hygiene scanning, CycloneDX 1.5 CBOM &amp; SARIF 2.1.0 audits |
+| **NuClide Research Portal** | [nuclide-research.com](https://github.com/Nicholas-Michael-Kloster/nuclide-research.com) | Public zero-CDN static website source repository |
 
 ---
 
 <div align="center">
 
-*All computational biomedical, hardware, and AI prototypes are strictly non-clinical research instruments (`clinical_action_authorized=False`, `cure_claim=False`, `sentience_claimed=False`, `l5_agi_qualified=False`).*
+*All computational biomedical, hardware, and Creative Intelligence research prototypes are strictly non-clinical instruments (`clinical_action_authorized=False`, `cure_claim=False`, `sentience_claimed=False`, `zoe_clone_claimed=False`, `l5_agi_qualified=False`).*
 
-**[nuclide-research.com](https://nuclide-research.com/)** · **[GitHub Sponsors](https://github.com/sponsors/Nicholas-Michael-Kloster)**
+**[nuclide-research.com](https://nuclide-research.com/)** · **[Free SafeConvert](https://nuclide-research.com/safeconvert/)** · **[GitHub Sponsors](https://github.com/sponsors/Nicholas-Michael-Kloster)**
 
 </div>
