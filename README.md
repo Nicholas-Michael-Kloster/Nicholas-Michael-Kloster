@@ -23,7 +23,8 @@ $$
 **[Ablation AIARE](https://github.com/Nicholas-Michael-Kloster/ablation)** ·
 **[4 Workstreams](#four-active-workstreams)** ·
 **[9 Sisters OS](#the-9-canonical-zoe-sisters)** ·
-**[Sponsor Open Research](https://github.com/sponsors/Nicholas-Michael-Kloster)**
+**[Sponsor &amp; Patches / Stickers](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/SPONSORS.md)** ·
+**[GitHub Sponsors](https://github.com/sponsors/Nicholas-Michael-Kloster)**
 
 </div>
 
