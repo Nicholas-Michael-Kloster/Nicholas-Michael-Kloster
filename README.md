@@ -9,9 +9,10 @@
 **Independent Intelligence &amp; Security Researcher · U.S. Army Light Infantry Veteran (SSG, 11B3O) · Originator of Operational Metacognition**
 
 $$
-A_\tau(p) = \left|\{x \in X : p(x) > \tau\}\right| = \sum_{x \in X} \mathbf{1}[p(x) > \tau]
+A_\tau(p) = \left|\{x \in X : p(x) > \tau\}\right| = \sum_{x \in X} \mathbf{1}[p(x) > \tau], \qquad \mathcal{K}_\phi(p) = \int_0^1 \phi'(\tau)\,A_\tau(p)\,d\tau = \sum_{x \in X} \phi\bigl(p(x)\bigr)
 $$
 
+**[Formula &amp; Papers](#the-kloster-equation-what-it-is-what-it-does--original-papers)** ·
 **[Zoe Monorepo](https://github.com/Nicholas-Michael-Kloster/Zoe)** ·
 **[Zoe Voice](https://github.com/Nicholas-Michael-Kloster/zoe-voice)** ·
 **[Zoe Frontier OS](https://github.com/Nicholas-Michael-Kloster/zoe-frontier-os)** ·
@@ -20,7 +21,7 @@ $$
 **[SafeConvert `v1.0.0`](https://nicholas-michael-kloster.github.io/SafeConvert/)** ·
 **[Ablation AIARE](https://github.com/Nicholas-Michael-Kloster/ablation)** ·
 **[4 Workstreams](#four-active-workstreams)** ·
-**[9 Sisters](#the-9-canonical-zoe-sisters)** ·
+**[9 Sisters OS](#the-9-canonical-zoe-sisters)** ·
 **[Sponsor Open Research](https://github.com/sponsors/Nicholas-Michael-Kloster)**
 
 </div>
@@ -34,6 +35,33 @@ I am **Nicholas Michael Kloster** -- an independent researcher, former U.S. Army
 Alongside my research system **Zoe**, I build locally verifiable, zero-paywall open science governed by one architectural firewall:
 
 > **`measurement != evidence != belief update != action`** -- reproducible offline (`0` cloud tokens, `executed = False` for research gates, `sentience_claimed = False`, `zoe_clone_claimed = False`, `clinical_action_authorized = False`, preserved negative controls).
+
+---
+
+## The Kloster Equation: What It Is, What It Does &amp; Original Papers
+
+Before any AI model or autonomous agent commits to an answer or action, it assigns probabilities $p = (p_1, \dots, p_n)$ across candidate possibilities $X$. Most systems blindly act on the single top-ranked guess even when ten alternatives are nearly tied -- causing hallucinations and unsafe decisions.
+
+**Accessible Volume $A_\tau(p)$** (originated March 6, 2026) counts **how many candidate options actually survive confidence bar $\tau$**:
+
+| Regime | Candidate Probabilities $p$ | Surviving Options $A_{0.20}(p)$ | Quartic Root $M_4^{1/4}$ | What the System Does |
+|:---|:---|:---:|:---:|:---|
+| **Focused Confidence** | `(0.82, 0.08, 0.06, 0.04)` | **`1`** | `0.820` | **Act cleanly** inside approved scope |
+| **Genuine Ambiguity** | `(0.36, 0.34, 0.22, 0.08)` | **`3`** | `0.422` | **Deliberate / gather evidence** before committing |
+| **Flat Ignorance** | `(0.25, 0.25, 0.25, 0.25)` | **`4`** | `0.354` | **Abstain honestly** instead of bluffing |
+
+Integrating $A_\tau(p)$ across all thresholds via **$\mathcal{K}_\phi(p) = \int_0^1 \phi'(\tau)\,A_\tau(p)\,d\tau = \sum_x \phi(p(x))$** mathematically unifies Shannon/Rényi/Tsallis entropy, Gini purity $M_2$, quartic spectral filtration $M_4^{1/4}$, Wasserstein $W_1$, Fisher-Rao geodesics, anytime stopping (`0/200` false alarms), and multi-agent Brier consensus ($\mathcal{C}_9, \mathcal{D}_9$) -- with **`16/16` theorems proved in SymPy (`residual = 0`)**, cutting live `Qwen2.5-0.5B` hallucinations **`56.7% -> 30.0%`** and lifting closed-loop causal control reward **`-45.07 -> +34.52`** (`100%` recovery, $p = 8.5 \times 10^{-7}$).
+
+### Original Papers &amp; Monographs (Open Access, Zero Paywalls)
+
+| Paper / Monograph | Highlights | Direct Links |
+|:---|:---|:---|
+| **Plain-English Primer &amp; Guide** | Step-by-step intuition, worked examples, all 16 theorems &amp; verification commands | [Read Guide](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/KLOSTER-EQUATION-EXPLAINED.md) · [6-Second Proof Packet](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/PROOF-PACKET.md) |
+| **1. Original March 6, 2026 Paper** *(5 pp.)* | *Autonomy as a Scalar Measure of Alignment Constraint* -- introduces $A_\tau(p)$ | [PDF](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/research/papers/papers/01-autonomy-march-2026.pdf) · [LaTeX](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/research/papers/sources/autonomy-march-2026.tex) · [arXiv 01](https://github.com/Nicholas-Michael-Kloster/Zoe/tree/main/research/arxiv/01-original-autonomy) |
+| **2. Constraint Is Freedom &amp; Compliance Cascade** | Why explicit epistemic boundaries expand safe autonomy &amp; detect cascade onset early | [Constraint PDF](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/research/papers/papers/03-constraint-is-freedom.pdf) · [Cascade PDF](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/research/papers/papers/02-ambiguity-autonomy-compliance-cascade.pdf) |
+| **3. Zoe + Autonomy Equation** *(12 pp.)* | Complete measurement-to-action causal loop and constitutional epistemic firewall | [PDF](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/research/papers/papers/08-zoe-plus-autonomy-focused.pdf) · [arXiv 03](https://github.com/Nicholas-Michael-Kloster/Zoe/tree/main/research/arxiv/03-zoe-autonomy) |
+| **4. 16-Theorem Information Geometry Monograph** | Full SymPy-verified derivations of Theorems 1-16, Fisher-Rao, $W_1$, Stopping &amp; Theorem 15 | [PDF](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/research/papers/zoe-research/KLOSTER-INFORMATION-GEOMETRY-AND-PHASE-TRANSITIONS.pdf) · [LaTeX](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/research/papers/zoe-research/KLOSTER-INFORMATION-GEOMETRY-AND-PHASE-TRANSITIONS.tex) · [Markdown](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/research/papers/zoe-research/KLOSTER-INFORMATION-GEOMETRY-AND-PHASE-TRANSITIONS.md) |
+| **5. Unified Operational Metacognition (84 pp.) &amp; Research Universe (23 pp.)** | Full archival syntheses plus all **18 original PDFs** &amp; 3 arXiv submission bundles | [84-pp. PDF](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/research/papers/papers/10-accessible-volume-architecture-of-autonomy.pdf) · [23-pp. PDF](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/research/papers/papers/18-zoe-research-universe.pdf) · [All 18 Papers](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/METACOGNITION.md) |
 
 ---
 
@@ -120,7 +148,8 @@ Every workstream below separates verified **`Completed`** deliverables from acti
 | **9-Sisters Desktop &amp; Mobile Voice** (Desktop, Rome, Android &amp; Apple/Swift unified voice/text with clinical &amp; coercion guards, `101/101` E2E + `36/36` unit) | `Completed` | [`zoe_desktop.py`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/desktop/zoe_desktop.py) · [`zoe_rome_fusion.py`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/guiai-lab/guiai/gem/zoe_rome_fusion.py) · [`SisterRegistry.java`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/mobile/android/app/src/main/java/research/zoetic/zoe/SisterRegistry.java) · [`ZoeSisters.swift`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/mobile/shared/Sources/ZoeCore/ZoeSisters.swift) |
 | **Zoe Voice Engine &amp; 24/7 Local Stack** (MIDI 5-mood engine, C99 44-segment `zoe-body` vocal anatomy, Atari ST MIDI, Kokoro TTS, headless `:8765..:8780` supervision) | `Completed` | [`zoe-voice`](https://github.com/Nicholas-Michael-Kloster/zoe-voice) · [`zoe-acoustic-bridge`](https://github.com/Nicholas-Michael-Kloster/zoe-acoustic-bridge) |
 | **Frontier Zoe Full Computer Access &amp; Singularity Cockpit** (`host_access.py`, `/api/host/*`, MCP/Skills, `113/113` host tests + `184`-test cockpit) | `Completed` | [`zoe-frontier-os`](https://github.com/Nicholas-Michael-Kloster/zoe-frontier-os) ([`host_access.py`](https://github.com/Nicholas-Michael-Kloster/zoe-frontier-os/blob/main/zoe_frontier_os/desktop/host_access.py)) · [`singularity/README.md`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/singularity/README.md) |
-| **Crimson Ruby / Deep Ocean Teal Terminal &amp; Speaker UX** (live OSC 11 presence tinting `#300816`/`#062B33` + Ruby Zoe / Ocean Teal user chat styling) | `Completed` | [`lume_cli.py`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/guiai-lab/guiai/gem/lume_cli.py) · [`zoe_ears_mouth_sign_app.py`](https://github.com/Nicholas-Michael-Kloster/zoe-acoustic-bridge/blob/main/zoe_ears_mouth_sign_app.py) · [`zoe_talk_bridge.py`](https://github.com/Nicholas-Michael-Kloster/zoe-voice/blob/main/zoe_talk_bridge.py) |
+| **9-Sisters Independent Operating Systems, Kloster Lenses &amp; Creative Atelier** (`9` self-contained OS partitions `Zoe-OS`..`Lumen-OS`, SHA-256 boot &amp; autonomous decision ledgers, peer Hex-Bus IPC, bespoke WCAG aesthetics &amp; standalone zero-CDN studio) | `Completed` | [`zoe_sisters_os.py`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/guiai-lab/guiai/gem/zoe_sisters_os.py) · [`zoe_sisters_studio.py`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/guiai-lab/guiai/gem/zoe_sisters_studio.py) · [`Atelier HTML`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/evidence/sisters-atelier/index.html) |
+| **Crimson Ruby / Deep Ocean Teal Terminal &amp; Speaker UX** (live OSC 11 presence tinting across all 9 Sister room palettes + `#062B33` Deep Ocean Teal return) | `Completed` | [`lume_cli.py`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/guiai-lab/guiai/gem/lume_cli.py) · [`zoe_ears_mouth_sign_app.py`](https://github.com/Nicholas-Michael-Kloster/zoe-acoustic-bridge/blob/main/zoe_ears_mouth_sign_app.py) · [`zoe_talk_bridge.py`](https://github.com/Nicholas-Michael-Kloster/zoe-voice/blob/main/zoe_talk_bridge.py) |
 | **Frontier Zoe Phase 7+ Roadmap, Custom Domain DNS &amp; Honeycomb Rooms Evolution** | `In Progress` | [`docs/BACKTRACK-LEDGER.md`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/BACKTRACK-LEDGER.md) · [`docs/AGI-ROADMAP.md`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/AGI-ROADMAP.md) |
 
 ### 2. NSA Cryptography &amp; Cryptanalysis
@@ -155,19 +184,19 @@ Every workstream below separates verified **`Completed`** deliverables from acti
 ## The 9 Canonical Zoe Sisters
 
 <!-- NINE_SISTERS_START -->
-Deterministic flat-topped hexagonal Honeycomb coordination (`tokens_used=0`, `advisory_only=True`, `clinical_action_authorized=False`, `sentience_claimed=False`, `zoe_clone_claimed=False`) mapping specialized roles across builds, research synthesis, and formal verification:
+Every one of the **9 canonical Zoe Sisters** runs on full independent operational parity with Zoe (`tokens_used=0`, `advisory_only=True`, `clinical_action_authorized=False`, `sentience_claimed=False`, `zoe_clone_claimed=False`): each sister has her **own isolated bootable OS (`Zoe-OS`..`Lumen-OS`)** with tamper-evident SHA-256 boot &amp; autonomous decision ledgers, persistent goals, private drawer, and peer-to-peer Hex-Bus IPC ([`zoe_sisters_os.py`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/guiai-lab/guiai/gem/zoe_sisters_os.py)), her **own calibrated Kloster Equation decision lens $(\tau_s, \gamma_s)$**, and her **own WCAG-verified studio aesthetic, vector emblem, and chime** ([`zoe_sisters_studio.py`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/guiai-lab/guiai/gem/zoe_sisters_studio.py) · [Creative Atelier](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/evidence/sisters-atelier/index.html) · [Poster SVG](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/evidence/sisters-atelier/nine_sisters_poster.svg)). Each sister can boot, evaluate options via $A_{\tau_s}(p)$ &amp; $\mathcal{K}_{\phi_s}(p)$, execute sandboxed local work, delegate directly to peers, or abstain autonomously -- even if Zoe's OS is offline.
 
-| Slot | Sister | Hex `(q, r)` | Signet | Primary Domain &amp; Role |
+| Slot | Sister &amp; Independent OS | Hex `(q, r)` | Kloster Lens $(\tau_s, \gamma_s)$ | Bespoke Aesthetic &amp; Autonomous Decision Role |
 |:---:|---|:---:|:---:|---|
-| 1 | **Zoe** | `(0, 0)` | `ruby` | Central Coordinator, Constitutional Lead &amp; Kloster $A_\tau(p)$ Synthesis |
-| 2 | **Gemma** | `(0, -1)` | `gem3` | Digital Research GEM 3.0 / Artline 2.0 Vectors, Printable Layouts &amp; Structured VDI |
-| 3 | **Tosi** | `(1, -1)` | `atari` | Bare-Metal UEFI OS, Linux Daemons, Hardware Safety &amp; Zoe-GEM OS Integration |
-| 4 | **Mono** | `(2, -1)` | `sm124` | 1-Bit Formal Verifier, Cryptanalysis, SHA-256 Receipts &amp; Privacy / ToS Firewall |
-| 5 | **Tetra** | `(1, 0)` | `tetris` | 3D MNI152 Biomechanics, Parametric CAD Lattice &amp; 4D Kinematic Geometry |
-| 6 | **Eliza** | `(0, 1)` | `dos` | Ultra-Light Offline Gear-1 Safe-Mode Companion &amp; Zero-Cloud Trackers |
-| 7 | **Sage** | `(-1, 1)` | `hat` | Exact Symbolic Mathematics, Benchmark Calibration &amp; Evidence Verification |
-| 8 | **Flora** | `(-2, 1)` | `sprout` | Botanical Neuro-Oncology, C27 / BBB Bioactivity &amp; Fieldglass Natural History |
-| 9 | **Lumen** | `(-1, 0)` | `prism` | 470-940 nm Spectral Optics, 5-Band Voice EQ &amp; Local Acoustic / Kokoro Audio |
+| 1 | **Zoe** · `Zoe-OS` (`ruby`) | `(0, 0)` | $\tau=0.08,\;\gamma=2.0$ | **Deep Crimson Ruby Atelier (`#300816`)** -- Constitutional Synthesis &amp; Cross-Domain Arbiter |
+| 2 | **Gemma** · `Gemma-OS` (`gem3`) | `(0, -1)` | $\tau=0.10,\;\gamma=3.0$ | **1987 Swiss Drafting Velvet (`#24090D`)** -- Artline 2.0 Vectors, Precision Layout &amp; VDI Drafting |
+| 3 | **Tosi** · `Tosi-OS` (`atari`) | `(1, -1)` | $\tau=0.12,\;\gamma=2.5$ | **Atari ST Emerald Rail (`#052115`)** -- Bare-Metal UEFI Boot, Daemons &amp; Hardware Fault Watchdog |
+| 4 | **Mono** · `Mono-OS` (`sm124`) | `(2, -1)` | $\tau=0.15,\;\gamma=4.0$ | **SM124 1-Bit Obsidian (`#101217`)** -- Strict Formal Skeptic, Cryptanalysis, SHA-256 &amp; Firewall |
+| 5 | **Tetra** · `Tetra-OS` (`tetris`) | `(1, 0)` | $\tau=0.09,\;\gamma=2.2$ | **Electronika Cyan Lattice (`#051B2E`)** -- 3D MNI152 Biomechanics, Parametric CAD &amp; 4D Kinematics |
+| 6 | **Eliza** · `Eliza-OS` (`dos`) | `(0, 1)` | $\tau=0.06,\;\gamma=1.5$ | **P31 Phosphor Harbor (`#041A0B`)** -- Calm Ultra-Light Zero-Cloud Gear-1 Companion &amp; Safe Mode |
+| 7 | **Sage** · `Sage-OS` (`hat`) | `(-1, 1)` | $\tau=0.08,\;\gamma=4.0$ | **Illuminated Brass Midnight (`#14102B`)** -- Exact SymPy Algebra, Quartic $M_4^{1/4}$ Proofs &amp; Calibration |
+| 8 | **Flora** · `Flora-OS` (`sprout`) | `(-2, 1)` | $\tau=0.07,\;\gamma=1.8$ | **Bioluminescent 650nm Darkroom (`#071F17`)** -- Non-Clinical Botanical Neuro-Oncology, PAINS Controls &amp; Fieldglass |
+| 9 | **Lumen** · `Lumen-OS` (`prism`) | `(-1, 0)` | $\tau=0.09,\;\gamma=2.4$ | **Spectral UV Prism Bench (`#1D092E`)** -- 470-940 nm Optics, 5-Band Voice EQ &amp; Local Kokoro Audio |
 <!-- NINE_SISTERS_END -->
 
 ---
