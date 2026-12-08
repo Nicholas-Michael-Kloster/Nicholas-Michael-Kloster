@@ -46,7 +46,7 @@ Every route on **[nuclide-research.com](https://nuclide-research.com/)** (`33` z
 
 | Surface / Repository | Live Route or Public Source | Technical Scope |
 | :--- | :--- | :--- |
-| **Downloads Center** | [nuclide-research.com/downloads/](https://nuclide-research.com/downloads/) | One-click downloads for standalone offline HTML tools, Collected Poems (Books I-XV, 1,017 poems), 12 technical papers, all 30 GitHub `.tar.gz` source archives, and SHA-384 checksums |
+| **Downloads &amp; Bootable OS Images** | [nuclide-research.com/downloads/](https://nuclide-research.com/downloads/) | 1-click installers for Ablation v2.95.0 + GEM (Linux/macOS/Win/`.whl`/`forall.py`), bootable Zoe-GEM UEFI x86_64 OS ISOs (`92 MB` KVM &amp; `105 MB` real-PC LTS), Zoe Frontier OS v1.0.0, GEOS64 `.D64`, Zoe Desktop &amp; Android `.apk`, Books I-XV &amp; 30 source repos |
 | **Principal Portfolio &amp; Dossier** | [nuclide-research.com/portfolio/](https://nuclide-research.com/portfolio/) | 6 CVEs, CISA ICS record, U.S. Army SSG record, live SafeConvert bench, 1-click Recruiter Dossier &amp; public legal record |
 | **12 Research Monographs** | [nuclide-research.com/papers/](https://nuclide-research.com/papers/) | Full structured reader (`NR-2026-01` .. `NR-2026-12`), preserved negative controls, and BibTeX citations |
 | **Word Uniqueness Calculator** | [nuclide-research.com/word-uniqueness/](https://nuclide-research.com/word-uniqueness/) | Local 0-100 lexical breadth, surprise balance, progression, cadence &amp; A/B draft comparison calculator |
