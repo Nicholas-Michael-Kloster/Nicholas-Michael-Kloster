@@ -7,8 +7,9 @@
 ### Principal Security, Binary Verification &amp; AI Systems Engineer &middot; Founder of **Nuclide Research**
 
 **[Principal Portfolio &amp; Recruiter Dossier](https://nuclide-research.com/portfolio/)** &middot;
+**[Downloads Center](https://nuclide-research.com/downloads/)** &middot;
 **[12 Research Monographs](https://nuclide-research.com/papers/)** &middot;
-**[All 1004 Built Creations](https://nuclide-research.com/labs/#complete-arsenal)** &middot;
+**[All 1,009 Repositories and Tools](https://nuclide-research.com/labs/#complete-arsenal)** &middot;
 **[Ablation v3.0 + GEM](https://nuclide-research.com/ablation-v3/)** &middot;
 **[The Atelier](https://nuclide-research.com/atelier/)**
 
@@ -41,15 +42,16 @@ I am **Nicholas Michael Kloster** - an independent vulnerability researcher, sys
 
 ## Live Open Platform &amp; All 30 Public GitHub Repositories
 
-Every route on **[nuclide-research.com](https://nuclide-research.com/)** (`32` zero-CDN strict-CSP HTML5 routes + `1,008` cataloged repositories, web studios, standalone systems, monorepo components, research monographs &amp; decks, CLI tools, GEM 3.0 modules, Ablation binary analyzers, and verification suites) and all **30 public repositories** under `@Nicholas-Michael-Kloster` are open and directly inspectable:
+Every route on **[nuclide-research.com](https://nuclide-research.com/)** (`33` zero-CDN strict-CSP HTML5 routes + `1,009` cataloged repositories, web studios, standalone systems, monorepo components, research monographs &amp; decks, CLI tools, GEM 3.0 modules, Ablation binary analyzers, and verification suites) and all **30 public repositories** under `@Nicholas-Michael-Kloster` are open and directly inspectable:
 
 | Surface / Repository | Live Route or Public Source | Technical Scope |
 | :--- | :--- | :--- |
+| **Downloads Center** | [nuclide-research.com/downloads/](https://nuclide-research.com/downloads/) | One-click downloads for standalone offline HTML tools, Collected Poems (Books I-XV, 1,017 poems), 12 technical papers, all 30 GitHub `.tar.gz` source archives, and SHA-384 checksums |
 | **Principal Portfolio &amp; Dossier** | [nuclide-research.com/portfolio/](https://nuclide-research.com/portfolio/) | 6 CVEs, CISA ICS record, U.S. Army SSG record, live SafeConvert bench, 1-click Recruiter Dossier &amp; public legal record |
 | **12 Research Monographs** | [nuclide-research.com/papers/](https://nuclide-research.com/papers/) | Full structured reader (`NR-2026-01` .. `NR-2026-12`), preserved negative controls, and BibTeX citations |
 | **Word Uniqueness Calculator** | [nuclide-research.com/word-uniqueness/](https://nuclide-research.com/word-uniqueness/) | Local 0-100 lexical breadth, surprise balance, progression, cadence &amp; A/B draft comparison calculator |
 | **Collected Poems (Books I-XV)** | [nuclide-research.com/collected-poems/](https://nuclide-research.com/collected-poems/) | All 15 chronological notebooks (2010-2016: 1,017 poems, 93,904 words, 9,242 unique word types) &amp; first-draft statistical study |
-| **All 1,008 Repositories and Tools** | [nuclide-research.com/labs/#complete-arsenal](https://nuclide-research.com/labs/#complete-arsenal) | Searchable 9-layer directory of all 1,008 public repos, studios, systems, monographs, GEM 3.0 modules, Ablation analyzers &amp; verifiers |
+| **All 1,009 Repositories and Tools** | [nuclide-research.com/labs/#complete-arsenal](https://nuclide-research.com/labs/#complete-arsenal) | Searchable 9-layer directory of all 1,009 public repos, studios, systems, monographs, GEM 3.0 modules, Ablation analyzers &amp; verifiers |
 | **Ablation v3.0 + GEM** | [ablation](https://github.com/Nicholas-Michael-Kloster/ablation) &middot; [Live Studio](https://nuclide-research.com/ablation-v3/) | 37+ ISA static/symbolic binary analysis, FORGE AST auditor, CellGemma min-cut &amp; outbound DLP scrubber |
 | **Zoe &amp; 9-Sister Honeycomb** | [Zoe](https://github.com/Nicholas-Michael-Kloster/Zoe) &middot; [Live Studio](https://nuclide-research.com/zoe/) | Offline epistemic workspace, 9-Sister hexagonal router, Dual-Path verifier &amp; 10-Article Constitutional runtime |
 | **Zoe Autonomy &amp; 5-Ruler Arena** | [Zoe-Autonomy](https://github.com/Nicholas-Michael-Kloster/Zoe-Autonomy) &middot; [Live Lab](https://nuclide-research.com/autonomy-lab/) | 5-Ruler evaluation suite, 6-World Tomography Arena, and C99/C++17/Rust cross-language parity |
@@ -67,6 +69,6 @@ Every route on **[nuclide-research.com](https://nuclide-research.com/)** (`32` z
 
 *All computational biomedical, hardware, and Creative Intelligence research instruments are strictly non-clinical (`advisory_only=True`, `clinical_action_authorized=False`, `cure_claim=False`, `wet_lab_validation_required=True`, `sentience_claimed=False`, `zoe_clone_claimed=False`, `l5_agi_qualified=False`).*
 
-**[nuclide-research.com](https://nuclide-research.com/)** &middot; **[Portfolio](https://nuclide-research.com/portfolio/)** &middot; **[Monographs](https://nuclide-research.com/papers/)** &middot; **[All 1004 Creations](https://nuclide-research.com/labs/#complete-arsenal)** &middot; **[Checksums](https://nuclide-research.com/buy/)**
+**[nuclide-research.com](https://nuclide-research.com/)** &middot; **[Downloads](https://nuclide-research.com/downloads/)** &middot; **[Portfolio](https://nuclide-research.com/portfolio/)** &middot; **[Monographs](https://nuclide-research.com/papers/)** &middot; **[All 1,009 Repositories and Tools](https://nuclide-research.com/labs/#complete-arsenal)** &middot; **[Checksums](https://nuclide-research.com/buy/)**
 
 </div>
