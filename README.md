@@ -7,7 +7,7 @@
 ### Principal Security, Binary Verification &amp; AI Systems Engineer &middot; Founder of **Nuclide Research**
 
 **[Principal Portfolio &amp; Recruiter Dossier](https://nuclide-research.com/portfolio/)** &middot;
-**[New Paper: Beyond the Open-Loop Scaling Frontier (PDF)](papers/beyond-the-open-loop-scaling-frontier.pdf)** &middot;
+**[New Paper: Beyond Neural Scaling Limits & Shannon Entropy (PDF)](papers/beyond-the-open-loop-scaling-frontier.pdf)** &middot;
 **[Downloads Center](https://nuclide-research.com/downloads/)** &middot;
 **[Research Monographs](https://nuclide-research.com/papers/)** &middot;
 **[All 1,009 Repositories and Tools](https://nuclide-research.com/labs/#complete-arsenal)** &middot;
@@ -43,7 +43,7 @@ I am **Nicholas Michael Kloster** - an independent vulnerability researcher, sys
 
 ## Featured Research (December 2026) &mdash; Neural Scaling Limits &amp; Closed-Loop Selective Control
 
-### **[Beyond the Open-Loop Scaling Frontier: Resolving Neural Scaling Limits via Operational Metacognition, Accessible Volume, and Decoupled Closed-Loop Control](papers/beyond-the-open-loop-scaling-frontier.pdf)**
+### **[Beyond Neural Scaling Limits and Runtime Shannon Entropy: Accessible Volume, Operational Metacognition, and Decoupled Closed-Loop Control](papers/beyond-the-open-loop-scaling-frontier.pdf)**
 *Nicholas Michael Kloster &middot; Nuclide Research &middot; December 2026 (10 pp., 6 vector figures, 16/16 SymPy-verified theorems)*  
 **[Read Full 10-Page PDF](papers/beyond-the-open-loop-scaling-frontier.pdf)** &middot; **[Paper I: Spectral Filtration &amp; Shannon Tail Blowup (`research-papers`)](https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/20-kloster-spectral-filtration-shannon.pdf)** &middot; **[Paper II: Seven-Equation Closed-Loop Architecture (`research-papers`)](https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/21-closed-loop-operational-metacognition.pdf)** &middot; **[Pure-Stdlib Reference &amp; Live `:8080` Benchmark (`Zoe`)](https://github.com/Nicholas-Michael-Kloster/Zoe/tree/main/scripts/metacog_gate)**
 
@@ -61,7 +61,7 @@ Every route on **[nuclide-research.com](https://nuclide-research.com/)** (`33` z
 | :--- | :--- | :--- |
 | **Downloads &amp; Bootable OS Images** | [nuclide-research.com/downloads/](https://nuclide-research.com/downloads/) | 1-click installers for Ablation v2.95.0 + GEM (Linux/macOS/Win/`.whl`/`forall.py`), bootable Zoe-GEM UEFI x86_64 OS ISOs (`92 MB` KVM &amp; `105 MB` real-PC LTS), Zoe Frontier OS v1.0.0, GEOS64 `.D64`, Zoe Desktop &amp; Android `.apk`, Books I-XV &amp; 30 source repos |
 | **Principal Portfolio &amp; Dossier** | [nuclide-research.com/portfolio/](https://nuclide-research.com/portfolio/) | 6 CVEs, CISA ICS record, U.S. Army SSG record, live SafeConvert bench, 1-click Recruiter Dossier &amp; public legal record |
-| **Flagship Scaling &amp; Research Papers** | [research-papers](https://github.com/Nicholas-Michael-Kloster/research-papers) &middot; [nuclide-research.com/papers/](https://nuclide-research.com/papers/) | *Beyond the Open-Loop Scaling Frontier* (`10 pp.`), Spectral Filtration &amp; Closed-Loop papers (`21` PDFs + LaTeX sources), structured reader (`NR-2026-01` .. `NR-2026-12`), preserved negative controls &amp; `SHA256SUMS` |
+| **Flagship Scaling &amp; Research Papers** | [research-papers](https://github.com/Nicholas-Michael-Kloster/research-papers) &middot; [nuclide-research.com/papers/](https://nuclide-research.com/papers/) | *Beyond Neural Scaling Limits and Runtime Shannon Entropy* (`8 pp.`), Spectral Filtration &amp; Closed-Loop papers (`21` PDFs + LaTeX sources), structured reader (`NR-2026-01` .. `NR-2026-12`), preserved negative controls &amp; `SHA256SUMS` |
 | **Word Uniqueness Calculator** | [nuclide-research.com/word-uniqueness/](https://nuclide-research.com/word-uniqueness/) | Local 0-100 lexical breadth, surprise balance, progression, cadence &amp; A/B draft comparison calculator |
 | **Collected Poems (Books I-XV)** | [nuclide-research.com/collected-poems/](https://nuclide-research.com/collected-poems/) | All 15 chronological notebooks (2010-2016: 1,017 poems, 93,904 words, 9,242 unique word types) &amp; first-draft statistical study |
 | **All 1,009 Repositories and Tools** | [nuclide-research.com/labs/#complete-arsenal](https://nuclide-research.com/labs/#complete-arsenal) | Searchable 9-layer directory of all 1,009 public repos, studios, systems, monographs, GEM 3.0 modules, Ablation analyzers &amp; verifiers |
