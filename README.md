@@ -9,15 +9,6 @@
 </p>
 
 <p>
-<a href="https://www.nuclide-research.com/">nuclide-research.com</a> ·
-<a href="https://www.nuclide-research.com/research">Research Archive</a> ·
-<a href="papers/beyond-the-open-loop-scaling-frontier.pdf">Flagship Paper (PDF)</a> ·
-<a href="https://www.nuclide-research.com/evidence">SHA-256 Evidence</a> ·
-<a href="https://x.com/nicholasplus">@nicholasplus</a> ·
-<a href="mailto:ablation@nuclide-research.com">ablation@nuclide-research.com</a>
-</p>
-
-<p>
 <b>Runtime Shannon Entropy Visual Editions:</b>
 <a href="https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/22-shannon-entropy-mathematics-edition.pdf">Mathematics</a> ·
 <a href="https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/23-shannon-entropy-ai-edition.pdf">Artificial Intelligence</a> ·
