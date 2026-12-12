@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://www.nuclide-research.com/"><b>Nuclide Research</b></a> · Kansas City<br/>
-  Your custom line here.
+  I reverse engineer stripped binaries, build mathematical brakes for local AI, and publish the raw evidence.
 </p>
 
 <p>
