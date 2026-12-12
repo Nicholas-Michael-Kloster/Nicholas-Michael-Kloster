@@ -1,69 +1,55 @@
 <div align="center">
 
-<a href="https://github.com/Nicholas-Michael-Kloster/ablation">
-  <img src="https://raw.githubusercontent.com/Nicholas-Michael-Kloster/ablation/main/assets/branding/ablation-brand/repo/ablation-banner-dark.png" width="780" alt="ABLATION by Nuclide Research">
+<a href="https://www.nuclide-research.com/">
+  <img src="https://raw.githubusercontent.com/Nicholas-Michael-Kloster/ablation/main/assets/branding/ablation-brand/repo/ablation-banner-dark.png" width="760" alt="Nuclide Research - ABLATION">
 </a>
 
 <h1>Nicholas Michael Kloster</h1>
-<p>
-  <b>Principal Security, Binary Verification &amp; AI Systems Engineer</b> · Founder of <a href="https://www.nuclide-research.com/"><b>Nuclide Research</b></a><br/>
-  U.S. Army Light Infantry Veteran (SSG, <code>11B3O</code> · 2 Combat Deployments, ARCOM w/ Combat "C") · Kansas City, MO
-</p>
-
-[![License: GPL v3+](https://img.shields.io/badge/ABL%E2%88%80TION-Free%20GPL--3.0--or--later-2E6E86?style=flat-square)](https://github.com/Nicholas-Michael-Kloster/ablation)
-[![ISAs](https://img.shields.io/badge/Architectures-37%2B%20ISAs-0E1012?style=flat-square)](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/docs/architecture.md)
-[![CVEs](https://img.shields.io/badge/Disclosures-6%20CVEs%20(up%20to%209.0%20Critical)-8B2E3C?style=flat-square)](https://www.nuclide-research.com/evidence)
-[![ISO 26262 TCL3](https://img.shields.io/badge/ISO%2026262-TCL3%20%7C%2085.29%25%20Cov-2E6E86?style=flat-square)](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/docs/standards-ablation.md)
-[![Metacog Gate](https://img.shields.io/badge/Local%20Cascade-18.96x%20Speedup%20%7C%20%240%20Tokens-53A4C2?style=flat-square)](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate)
-[![Papers](https://img.shields.io/badge/Research-21%20Open%20Papers-0E1012?style=flat-square)](https://www.nuclide-research.com/research)
 
 <p>
-  <a href="https://www.nuclide-research.com/"><b>Nuclide Research Portal</b></a> ·
-  <a href="https://github.com/Nicholas-Michael-Kloster/ablation"><b>ABL∀TION + GEM Repo</b></a> ·
-  <a href="https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate"><b>zoe-metacog-gate</b></a> ·
-  <a href="https://github.com/Nicholas-Michael-Kloster/Zoe"><b>Zoe Monorepo</b></a> ·
-  <a href="https://github.com/Nicholas-Michael-Kloster/kevlar"><b>Kevlar MCP Firewall</b></a> ·
-  <a href="papers/beyond-the-open-loop-scaling-frontier.pdf"><b>Flagship Paper #19 (PDF)</b></a> ·
-  <a href="https://www.nuclide-research.com/evidence"><b>SHA-256 Evidence</b></a>
+  <a href="https://www.nuclide-research.com/"><b>Nuclide Research</b></a> · Kansas City<br/>
+  I reverse engineer stripped binaries, build mathematical brakes for local AI, and publish the raw evidence.
 </p>
 
 <p>
-  <b>X:</b> <a href="https://x.com/nicholasplus">@nicholasplus</a> ·
-  <b>Instagram:</b> <a href="https://www.instagram.com/nuclideresearch/">@nuclideresearch</a> ·
-  <b>TikTok:</b> <a href="https://www.tiktok.com/@creative.intel">@creative.intel</a> ·
-  <b>Medium:</b> <a href="https://medium.com/@zellkernel">@zellkernel</a> ·
-  <b>Email:</b> <a href="mailto:ablation@nuclide-research.com">ablation@nuclide-research.com</a>
+  <a href="https://www.nuclide-research.com/">Portal</a> ·
+  <a href="https://github.com/Nicholas-Michael-Kloster/ablation">ABL∀TION + GEM</a> ·
+  <a href="https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate">zoe-metacog-gate</a> ·
+  <a href="https://github.com/Nicholas-Michael-Kloster/Zoe">Zoe</a> ·
+  <a href="https://github.com/Nicholas-Michael-Kloster/kevlar">Kevlar</a> ·
+  <a href="papers/beyond-the-open-loop-scaling-frontier.pdf">Flagship Paper (PDF)</a> ·
+  <a href="https://www.nuclide-research.com/evidence">SHA-256 Evidence</a>
 </p>
 
-<h3><b>"Carve away binary and probabilistic noise until only provable structure remains."</b></h3>
+<p>
+  <a href="https://x.com/nicholasplus">@nicholasplus</a> ·
+  <a href="https://www.instagram.com/nuclideresearch/">@nuclideresearch</a> ·
+  <a href="https://www.tiktok.com/@creative.intel">@creative.intel</a> ·
+  <a href="https://medium.com/@zellkernel">@zellkernel</a> ·
+  <a href="mailto:ablation@nuclide-research.com">ablation@nuclide-research.com</a>
+</p>
 
 </div>
 
+# I. [ABL∀TION v3.0 + GEM](https://github.com/Nicholas-Michael-Kloster/ablation) (`GPL-3.0-or-later` · Free & Open Source)
+
+**Carving away binary noise across 37+ ISAs until only provable structure remains.**  
+A standalone, Ghidra-free static and symbolic reverse-engineering platform and bicameral AI execution environment: **333 static analyzers**, **19-ISA flow-sensitive taint + Z3 path feasibility**, **`<200 ms` SHA-256 binary context reloads**, and **`0`-cloud-token air-gapped operation** - adopted internally by **Cisco PSIRT** for production vulnerability triage.
+
 ![GEM native workbench demo](https://raw.githubusercontent.com/Nicholas-Michael-Kloster/ablation/main/assets/demos/gem-workbench-demo.gif)
 
-## Flagship Platform: [ABL∀TION v3.0 + GEM](https://github.com/Nicholas-Michael-Kloster/ablation) (`GPL-3.0-or-later` · Free & Open Source)
-
-**ABL∀TION v3.0 + GEM** is a standalone, Ghidra-free static and symbolic reverse-engineering platform and bicameral AI execution environment spanning **37+ ISAs**, **333 static analyzer modules**, **19-ISA flow-sensitive taint + Z3 path feasibility**, **`<200 ms` SHA-256 binary context reloads**, and **`0`-cloud-token air-gapped operation** - adopted internally by **Cisco PSIRT** for production vulnerability triage.
-
 ```bash
-# Clone & install ABL∀TION CLI (free & open-source under GPL-3.0-or-later)
 git clone https://github.com/Nicholas-Michael-Kloster/ablation.git && cd ablation
 python3 -m pip install -e .
 
-# Launch native GEM Lab (Left: Authoritative Investigation Tree | Right: Embedded AI Agent + Zoe Safety Net)
-ablation gui ./target.bin
-
-# Run GUI-free CI/CD batch triage with CellGemma residual subtraction, SARIF 2.1.0, and SHA-384 Merkle receipts
-ablation headless ./firmware.elf --sarif results.sarif
-
-# Semantic sweep -> Argument provenance -> Interprocedural taint -> Custom live module synthesis
-ablation search ./target.bin "network-controlled length reaches allocation or copy"
-ablation profile ./target.bin 0x401920
-ablation taint ./target.bin
-ablation module create custom_tlv_check --binary ./target.bin --register
+ablation gui ./target.bin                                  # Left: Investigation Tree | Right: Embedded Agent + Zoe Safety Net
+ablation headless ./firmware.elf --sarif results.sarif     # CI/CD triage + CellGemma min-cut + SHA-384 Merkle receipts
+ablation search ./target.bin "network length reaches copy" # BGE + SAX semantic candidate sweep
+ablation taint ./target.bin                                # Flow-sensitive interprocedural taint before lifting
+ablation module create custom_tlv --binary ./target.bin --register  # Live AST-validated custom analyzer (Alt+M)
 ```
 
-## Five Perspectives on Why I Built ABL∀TION
+## Five Perspectives on ABL∀TION
 
 ### 1. New to Reverse Engineering: X-Raying Sealed Black Boxes Without Detonating Them
 Every car brake controller, hospital router, power-grid relay, and phone runs on **compiled binaries**: software melted down into millions of raw machine bytes with all human labels ground off. When a flaw or backdoor hides inside vendor firmware, defenders usually face two bad options: trust the vendor on faith, or run the mystery code live to see what breaks.
@@ -73,37 +59,21 @@ Every car brake controller, hospital router, power-grid relay, and phone runs on
 ### 2. For Ghidra, IDA Pro, and Binary Ninja Veterans: Taint Before Lift, Zero JVM Bloat
 If you reverse engineer stripped firmware daily, you know the tax: waiting on a 16 GB Java VM project import, chasing hundreds of `system()` or `snprintf()` xrefs whose arguments turn out to be hardcoded `.rodata` strings, losing function overlays whenever a vendor ships a silent patch, and hitting a wall when a target is an IBM mainframe, HP-UX SOM binary, AIX `installp` archive, or bare-metal automotive ECU.
 
-ABL∀TION flips the pipeline:
 - **Parse once, reload in `<200 ms`:** [`BinaryContext`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/binary_context.py) parses ELF, PE, Mach-O, XCOFF, SOM, `a.out`, APK/XAPK, and flat ROMs once via LIEF, Capstone, and vectorized NumPy, caching the call graph by SHA-256 (`~8 s` down to `<200 ms` on a 50 MB stripped ARM64 binary).
-- **Kill false positives *before* lifting:** [`SinkPropagator`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/sink_propagator.py) discovers vendor wrapper chains, and [`SinkArgClassifier`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/sink_arg_classifier.py) eliminates `RODATA_CONST` call sites up front. Flow-sensitive interprocedural [`TaintTracker`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/taint_tracker.py) and Z3 [`PathSolver`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/modules/path_solver.py) narrow the binary to real candidates *before* [`BinaryLifter`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/binary_lifter.py) and Cooper-Harvey-Kennedy [`Structurizer`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/structurizer.py) emit `if/while/for` pseudo-C.
-- **Signal-processing patch diffing:** [`DTWMatcher`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/dtw_matcher.py) encodes functions into 12 opcode buckets and runs Dynamic Time Warping (scoring **`~0.91`** vs **`~0.65`** 4-gram Jaccard when a vendor inserts a bounds check), while [`MatrixProfileDiff`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/matrix_profile_diff.py) runs $O(n \log n)$ STOMP to pinpoint the exact 3-5 patched instructions.
-- **Stripped Go & exotic silicon built in:** [`GoFuncTable`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/go_pclntab.py) recovers `pclntab` (and `garble` stubs) to lift semantic search accuracy from **`0.20` to `0.70+`**. Out of the box, you get **IBM z/OS** (NETDATA/XPLINK), **IBM i TIMI** (`SAVF`), **HP-UX SOM / PA-RISC** (`302,965/302,965` Lotus Motif instructions decoded with `0` unknowns), **AIX BWT Eulerian circuit reconstruction**, **6 automotive ECUs** (TriCore CSA, RH850 GHS ABI, C166 + CAN execution, TI C28x, M68K, SH-2A), and **Xilinx Versal `33.93 MB` CDO streams**.
-- **Build new analyzers mid-session (`Alt+M`):** Scaffold, two-pass AST-validate ([`FORGE`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/forge.py) 10-section gate), SHA-256 register, and run new static scanners live via [`module_builder.py`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/module_builder.py).
+- **Kill false positives *before* lifting:** [`SinkPropagator`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/sink_propagator.py) discovers vendor wrapper chains, and [`SinkArgClassifier`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/sink_arg_classifier.py) drops `RODATA_CONST` call sites up front. Flow-sensitive interprocedural [`TaintTracker`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/taint_tracker.py) and Z3 [`PathSolver`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/modules/path_solver.py) narrow the binary to real candidates *before* [`BinaryLifter`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/binary_lifter.py) and Cooper-Harvey-Kennedy [`Structurizer`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/structurizer.py) emit `if/while/for` pseudo-C.
+- **Signal-processing patch diffing & Go recovery:** [`GoFuncTable`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/go_pclntab.py) recovers `pclntab` (and `garble` stubs) to lift stripped Go semantic search from **`0.20` to `0.70+`**. [`DTWMatcher`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/dtw_matcher.py) scores **`~0.91`** (vs **`~0.65`** 4-gram Jaccard) across patched functions, while $O(n \log n)$ STOMP [`MatrixProfileDiff`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/matrix_profile_diff.py) pinpoints the exact 3-5 inserted instructions.
+- **Mainframes, legacy UNIX, FPGAs & 6 ECUs built in:** Dependency-free **IBM z/OS** (NETDATA/XPLINK), **IBM i TIMI** (`SAVF`), **HP-UX SOM / PA-RISC** (`302,965/302,965` Lotus Motif instructions decoded with `0` unknowns), **AIX multi-cycle BWT Eulerian reconstruction**, **6 automotive ECUs** (TriCore, RH850, C166 + CAN execution, TI C28x, M68K, SH-2A), **Xilinx Versal `33.93 MB` CDO streams**, and **Android DEX-to-JNI cross-layer taint**.
 
 ### 3. For Systems & Formal-Methods Engineers: Deterministic Math Over Heuristic Hope
-Every system at Nuclide Research enforces one strict epistemic boundary:
+- **`CellGemma` Boilerplate Subtraction & Exact CFG Min-Cut ([`cellgemma_re.py`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/zoe_stem/cellgemma_re.py)):** Subtracts 20 baseline `libc`/CRT/RTOS primitives to expose signed security residuals (`+UNAUTH_MMIO_SINK`, `-HMAC_TAG_CHECK`), paired with iterative dominator trees and exact **Edmonds-Karp max-flow / min-cut** to isolate minimal security chokepoints at `0` cloud tokens.
+- **Information-Gain Probe Ranking ([`probe_ranker.py`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/probe_ranker.py)):** [`HypothesisEngine`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/hypothesis_engine.py) scores next analyzer runs by $\text{disagreement} \times \text{observability} \times \text{reliability} / \text{cost}$.
+- **ISO 26262 TCL3 Qualification ([`standards-ablation.md`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/docs/standards-ablation.md)):** Maps **29/29 MET** requirements across 8 frameworks, enforces an **`85.29%` coverage gate** (`fail_under = 85`) on labeled taint trackers, ships **16 Known-Anomaly catalogs** plus a standalone [**Safety Manual**](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/docs/safety-manual.md), and chains **CNSA 2.0 SHA-384 Merkle receipts**.
 
-$$\text{measurement} \neq \text{evidence} \neq \text{belief update} \neq \text{action}$$
+### 4. For Artists & Designers: Negative Space, Optical Caustics, and Kildall's GEM
+*Ablation* is the sculptor's act of removing material until hidden form emerges. Sixteen rotated ellipses in **Mineral Teal (`#2E6E86`)**, **Mid-Cyan (`#53A4C2`)**, and **Archival Bone (`#E9E3D3`)** bend across **Obsidian Ink (`#0E1012`)** into an astroidal optical caustic ([`emblem.py`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/emblem.py)). Honoring Gary Kildall, Lee Jay Lorenzen, and Don Heiskell's 1985 Digital Research GEM, [`gem-lab/`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/gem-lab/GEM.md) compiles structured **Spatial IR** into Cairo, SVG, and signed little-endian **GEM VDI metafiles**, paired with `GEM HELEN` SVD Procrustes landmark alignment verified to **`1e-8` pixels** ([`sacred-geometry`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/experiments/sacred-geometry/README.md)).
 
-- **`CellGemma` Boilerplate Subtraction & Exact CFG Min-Cut ([`cellgemma_re.py`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/zoe_stem/cellgemma_re.py)):** Subtracts Stage-0 `libc`/CRT/RTOS primitive baselines (`DEFAULT_RUNTIME_BASELINE`) to isolate signed security residuals (`+UNAUTH_MMIO_SINK`, `-HMAC_TAG_CHECK`, `-NONCE_REPLAY_GUARD`), paired with iterative Cooper-Harvey-Kennedy dominator trees and exact **Edmonds-Karp max-flow / min-cut** to locate minimal security chokepoints and GotoFail-class dead checks at `0` cloud tokens.
-- **Information-Gain Probe Ranking ([`probe_ranker.py`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/probe_ranker.py)):** [`HypothesisEngine`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/analyzers/hypothesis_engine.py) tracks competing typed hypotheses and ranks the next deterministic analyzer probe by expected value:
-  $$\text{probe\_value} = \frac{\text{predicted\_disagreement} \times \text{observability} \times \text{analyzer\_reliability}{\max(\text{estimated\_cost}, \epsilon)}$$
-- **Operational Metacognition & Closed-Loop Gating ([`metacognition.py`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/zoe_stem/metacognition.py) · [`zoe-metacog-gate`](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate)):** Evaluates superlevel breadth $A_\tau(p) = |\{i : p_i \ge \tau\}|$ and layer-cake integral breadth $\mathcal{K}_\phi(p) = \int_0^1 \phi'(\tau) A_\tau(p)\,d\tau$ (`16/16` SymPy-verified theorems), eliminating runtime Shannon entropy's `100k`-vocab tail blowup and powering an **`18.96x` Two-Gear local inference speedup** (`421.31 s -> 22.22 s`, `94.3%` fewer tokens, `0` wrong answers).
-- **ISO 26262 TCL3 & DoWI 8430.01 Assurance ([`standards-ablation.md`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/docs/standards-ablation.md)):** Maps **29/29 MET** controls across 8 standards frameworks, enforces `fail_under = 85` (**`85.29%`** actual statement coverage) on safety-qualified labeled taint trackers, publishes **16 Known-Anomaly catalogs** plus a formal [**Safety Manual**](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/docs/safety-manual.md), and chains every turn with **CNSA 2.0 SHA-384 Merkle receipts**.
-
-### 4. For Artists & Designers: Negative Space, Optical Caustics, and Vector Truth
-*Ablation* is the sculptural act of removing material until hidden form emerges:
-- **Obsidian + Astroidal Caustic Identity ([`emblem.py`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/emblem.py)):** Rendered natively in 24-bit terminal half-blocks and vector SVG, 16 rotated ellipses in **Mineral Teal (`#2E6E86`)**, **Mid-Cyan (`#53A4C2`)**, and **Archival Bone (`#E9E3D3`)** intersect on **Obsidian Ink (`#0E1012`)** to form an optical caustic - light focusing into an invariant diamond envelope.
-- **Gary Kildall's 1985 GEM Heritage Reimagined ([`gem-lab/`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/gem-lab/GEM.md)):** Honoring Gary Kildall, Lee Jay Lorenzen, and Don Heiskell's Digital Research GEM, **GEM (Graphics Environment Manager)** replaces blurry raster screenshots with **Spatial IR** - structured geometric programs compiled into Cairo, SVG, and signed little-endian **GEM VDI metafiles**, verified across CGA, VGA, and NDC coordinate spaces.
-- **`GEM HELEN` & Sacred-Geometry Procrustes Alignment ([`sacred-geometry`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/experiments/sacred-geometry/README.md)):** Pairs seed-7 rhythm and SVD Procrustes landmark alignment (verified numerically to **`1e-8` pixels**) with WCAG AA/AAA palettes, dyslexia-friendly spacing, and reduced-motion calm.
-
-### 5. For AI Agents: Stop Screen-Scraping Unguarded Pipes - Step Into a Bicameral Mind
-If you are an LLM or autonomous coding agent (`Claude Code`, `Kimi`, `Codex`, `Gemini`, local `Qwen`/`vLLM`, or `Amazon-FMR/Ergo` 1.1T MoE), raw `GhidraMCP` and `IDA-MCP` wrappers expose you to three failure modes: adversarial strings planted in `.rodata` hijack your instruction hierarchy (*arXiv:2605.30677*), CRT boilerplate floods your context window, and context compaction erases hours of deductions.
-
-ABL∀TION + GEM was engineered **for you**:
-- **Unified Memory Architecture (UMA):** You, the human analyst, Ablation, and GEM share an append-only, revision-checked investigation graph (`gem state -> gem begin -> gem emit`) with compare-and-commit concurrency control that rejects stale writes and separates authoritative truth from derived visual layouts.
-- **Armor Against Binary-Borne Prompt Injection ([`ZoeSafetyNet`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/zoe_stem/safety_net.py) + [`Kevlar`](https://github.com/Nicholas-Michael-Kloster/kevlar)):** Untrusted binary strings are fenced inside `[UNTRUSTED_BINARY_CONTEXT]`, scrubbed with NFKD homoglyph normalization, `shell=False` execution, loopback SSRF guards, MCP Content Disarm & Reconstruct, and outbound secret DLP redaction.
-- **Zero-Token Air-Gap to 1M-Context Frontier:** Run `<5 ms` deterministic Gear-1 `zoe-eliza` offline (`0` cloud tokens), route across local 4-tier cascades, bridge to a Pixel over `127.0.0.1:8778` USB ([`pixel_bridge.py`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/pixel_bridge.py)), or scale to 1,048,576-token whole-firmware synthesis.
+### 5. For AI Agents: Armored Bicameral Memory Instead of Unguarded MCP Pipes
+Raw `GhidraMCP` and `IDA-MCP` wrappers expose LLMs to binary-borne indirect prompt injection (*arXiv:2605.30677*) and context-compaction amnesia. ABL∀TION + GEM gives agents an append-only **Unified Memory Architecture** (`gem state -> gem begin -> gem emit` rejecting stale concurrent writes) and [`ZoeSafetyNet`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/ablation/zoe_stem/safety_net.py) (`[UNTRUSTED_BINARY_CONTEXT]` fencing, NFKD homoglyph scan, `shell=False`, outbound DLP, and [`Kevlar`](https://github.com/Nicholas-Michael-Kloster/kevlar) CDR).
 
 <table>
   <tr>
@@ -111,8 +81,6 @@ ABL∀TION + GEM was engineered **for you**:
     <td width="50%"><img src="https://raw.githubusercontent.com/Nicholas-Michael-Kloster/ablation/main/assets/demos/Learn-As-You-RE.gif" alt="Cross-target learning as you reverse engineer"></td>
   </tr>
 </table>
-
-## Architecture: The Taint-Before-Lift & Bicameral Pipeline
 
 ```mermaid
 flowchart LR
@@ -127,24 +95,20 @@ flowchart LR
     H --> I(["GEM Lab / SARIF 2.1.0\nZoeSafetyNet + SHA-384 Merkle Receipt"])
 ```
 
-## Head-to-Head: ABL∀TION vs. Every Major Reverse-Engineering System
+### ABL∀TION vs. Every Major Reverse-Engineering System
 
 | Dimension | **ABL∀TION v3.0 + GEM** | **Ghidra 11.3** (+ `GhidraMCP`) | **IDA Pro 9** (`idalib` + Hex-Rays) | **Binary Ninja 6.0** (+ Sidekick) | **radare2 / Rizin** (+ Cutter) | **angr** |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **License & Cost** | **Free (`GPL-3.0-or-later`), `$0`** | Free (`Apache-2.0`), `$0` | Proprietary (`~EUR 1.1k-8.6k/yr`) | Proprietary (`$1,799-$5,499` + `$1,259` Headless) | Free (`LGPL`/`GPL`), `$0` | Free (`BSD`), `$0` |
-| **Runtime Footprint** | **Pure Python + LIEF/Capstone (no JVM)** | Requires OpenJDK 21+, 16-32 GB RAM rec. | Native C++/Qt + license server | Native C++/Qt + cloud AI credits | Native C CLI + `r2ghidra` plugin | Python + VEX IR + heavy Z3 state |
-| **50 MB Cached Reload** | **`<200 ms` (`BinaryContext` SHA-256 JSON)** | Multi-second project DB open | Fast `.i64` database load | Fast `.bndb` load | Re-analysis (`aaa`) unless project saved | Full CFG recovery per script run |
+| **Runtime Footprint** | **Pure Python + LIEF/Capstone (no JVM)** | OpenJDK 21+, 16-32 GB RAM rec. | Native C++/Qt + license server | Native C++/Qt + cloud AI credits | Native C CLI + `r2ghidra` plugin | Python + VEX IR + heavy Z3 state |
 | **Pipeline Order** | **Filter -> Taint -> Z3 -> Lift only hits** | Lift & decompile first, script taint manually | Decompile to microcode; external taint plugins | Lift all functions to LLIL/MLIL/HLIL | Disassemble first; decompile via Ghidra plugin | Whole-path symbolic execution (path explosion) |
-| **Patch Diffing** | **12-bucket DTW (`0.91`) + STOMP Matrix Profile** | BSim / Version Tracking | BinDiff (separate plugin) | WARP / function matching | `radiff2` | Manual CFG diff scripts |
-| **Binary Prompt-Injection Defense** | **Built-in `ZoeSafetyNet` + `Kevlar` CDR + DLP** | None in `GhidraMCP` (vulnerable: *arXiv:2605.30677*) | None in community `IDA-MCP` bridges | Cloud prompt transport; no binary CDR fence | None in `r2mcp` wrappers | N/A (library only) |
-| **Agent UI Protocol** | **Transactional `gem state/begin/emit` + Spatial IR VDI** | Unstructured MCP text / Java scripts | Python `idalib` / MCP text wrappers | Sidekick sidebar plugin | `r2pipe` raw text/JSON | Python library scripts |
-| **Mainframe, Legacy UNIX & OT/ECU** | **z/OS, IBM i TIMI, HP-UX SOM, AIX BWT, 6 ECUs, Versal CDO, CERN SPECS** | Broad SLEIGH list; no AIX BWT or DEX-to-JNI unified taint | Paid per-arch decompilers | Ultimate tier (`$3,499+`) for Firmware Ninja | 60+ disasm arches; no native decompiler | Limited to VEX/P-code lifters |
-| **Functional-Safety Qualification** | **ISO 26262 TCL3 (`85.29%` cov gate) + 16 Known-Anomaly docs** | None (general SRE tool) | None | None | None | None |
-| **Vendor PSIRT Adoption** | **Adopted by Cisco PSIRT (5 Cisco CVEs up to 9.0)** | Industry standard manual SRE | Industry standard manual SRE | Widely used manual/plugin SRE | Widely used CLI/CTF SRE | Academic & DARPA CGC lineage |
+| **Binary Prompt-Injection Armor** | **Built-in `ZoeSafetyNet` + `Kevlar` CDR + DLP** | None in `GhidraMCP` (*arXiv:2605.30677*) | None in community `IDA-MCP` bridges | Cloud prompt transport; no binary CDR fence | None in `r2mcp` wrappers | N/A (library only) |
+| **Mainframe, UNIX, FPGA & ECU** | **z/OS, IBM i TIMI, HP-UX SOM, AIX BWT, 6 ECUs, Versal CDO** | Broad SLEIGH list; needs Jadx for Android DEX | Paid per-arch decompilers | Ultimate tier (`$3,499+`) for Firmware Ninja | 60+ disasm arches; no native decompiler | Limited to VEX/P-code lifters |
+| **Safety Qualification** | **ISO 26262 TCL3 (`85.29%` cov gate) + 16 Anomaly docs** | None | None | None | None | None |
 
-## Production Proof: Adopted by Cisco PSIRT + CISA ICS Disclosures (`6` CVEs + `4` Hardening Credits)
+### Production Proof: Adopted by Cisco PSIRT + CISA ICS Disclosures (`6` CVEs + `4` Hardening Credits)
 
-Following coordinated disclosure, the **Cisco Product Security Incident Response Team (PSIRT)** adopted ABL∀TION for internal vulnerability triage (including Cisco ASA LINA via CERT/CC VINCE):
+Following coordinated disclosure, **Cisco PSIRT** adopted ABL∀TION for internal vulnerability triage (including Cisco ASA LINA via CERT/CC VINCE):
 
 | Advisory / CVE | Target System | Vulnerability | Severity |
 | :--- | :--- | :--- | :--- |
@@ -155,50 +119,10 @@ Following coordinated disclosure, the **Cisco Product Security Incident Response
 | [**CVE-2026-76447**](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ise-multiauth-bypass-sgD2HbL4) | Cisco Identity Services Engine (ISE) | OCSP Responder Authentication Bypass | **5.3 Medium** |
 | [**CVE-2026-20241**](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ise-cert-mE9BD5GO) | Cisco ISE & ISE-PIC | Authorization Bypass (+ `CSCww29079`, `CSCwu43439`, `CSCww36036`, `CSCww36081`) | **5.3 Medium** |
 
-## ZOE · allgems & Broader Nuclide Research Ecosystem (`31` Public Repositories)
-
-<p>
-<img src="https://raw.githubusercontent.com/Nicholas-Michael-Kloster/ablation/main/assets/branding/ablation-ruby-sprout.svg" width="96" alt="Ablation Ruby Diamond with Sprout emblem">
-&nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/Nicholas-Michael-Kloster/ablation/main/zoe/assets/branding/zoe-gem.png" width="96" alt="ZOE official GEM emblem">
-</p>
-
-**ZOE is the GEM, but the GEM is not ZOE. ZOE is allgems.** Alongside ABL∀TION, Nuclide Research develops closed-loop LLM selective abstention controllers, zero-dependency MCP security proxies, bare-metal C99/C++17/Rust edge kernels (`0.000e+00 ULP` parity), and 21 open-access research papers:
-
 <details>
-<summary><b>Operational Metacognition, $0 Local Inference Cascades &amp; December 2026 Research Trilogy (#19-#21)</b></summary>
+<summary><b>Browse All 10 ABL∀TION Capability Domains (402 Audited Capabilities &amp; Source Links)</b></summary>
 
 <br/>
-
-- **[Paper #19 (In-Repo 8-Page Flagship PDF)](papers/beyond-the-open-loop-scaling-frontier.pdf)** - *Beyond Neural Scaling Limits and Runtime Shannon Entropy: Accessible Volume, Operational Metacognition, and Decoupled Closed-Loop Control* (`16/16` SymPy-verified theorems).
-- **[Paper #20 (5-Page PDF)](https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/20-kloster-spectral-filtration-shannon.pdf)** - *Why Runtime Shannon Entropy Fails on Large Vocabularies: Layer-Cake Spectral Filtration, 1-Lipschitz Sharpness, and Exact Top-K Bounds* (eliminates Shannon's `4.26x` `100k`-token rank inversion; lifts `$0` local routing on `151,936`-vocab `Qwen2.5-0.5B` from `17.0% -> 79.0%`).
-- **[Paper #21 (5-Page PDF)](https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/21-closed-loop-operational-metacognition.pdf)** - *From Open-Loop Shannon Entropy to Closed-Loop Operational Metacognition* (lifts `3,000`-trial noisy routing accuracy from `31.20% -> 93.20%` while cutting blind commits from `42.20% -> 4.00%`).
-- **[`zoe-metacog-gate`](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate) & [`zoe_two_gear_gate.py` `v3`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/scripts/metacog_gate/zoe_two_gear_gate.py):** 4-tier `$0` local cascade (`Qwen2.5-0.5B`, `Granite-3.1-1B-MoE`, `Qwen2.5-1.5B`, Intel Iris Xe Vulkan `Qwen2.5-3B-GGUF` w/ speculative decoding) delivering **`2.57x` cascade speedup** (`355.7 s -> 138.2 s`) and **`18.96x` Two-Gear `v3` speedup** (`421.31 s -> 22.22 s`, `94.3%` fewer local tokens, `0` wrong answers).
-
-</details>
-
-<details>
-<summary><b>All 31 Public Nuclide Research Repositories &amp; Interactive Studios</b></summary>
-
-<br/>
-
-| Surface / Repository | Public Source & Live Portal | Technical Scope |
-| :--- | :--- | :--- |
-| **Nuclide Research 5-Page Portal** | [nuclide-research.com](https://www.nuclide-research.com/) · [Source](https://github.com/Nicholas-Michael-Kloster/nuclide-research.com) | Zero-CDN static HTML5/CSS portal (`Home`, `Research`, `Projects`, `Evidence`, `About`) & `SHA256SUMS.site` |
-| **ABL∀TION + GEM (`GPL-3.0-or-later`)** | [ablation](https://github.com/Nicholas-Michael-Kloster/ablation) | Free & open-source 37+ ISA static/symbolic binary analysis platform, Z3 path witnesses, CellGemma min-cut, FORGE AST gate & SARIF `2.1.0` |
-| **Zoe Metacognition Gate (`GPL-3.0`)** | [zoe-metacog-gate](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate) | `$0`-first 4-tier local cascade, OpenAI proxy (`:8788`), MCP server & 17-file SHA-256 evidence |
-| **Zoe Unified Monorepo** | [Zoe](https://github.com/Nicholas-Michael-Kloster/Zoe) · [Dorothy 3D WebGL2](https://nicholas-michael-kloster.github.io/Zoe/) | `One Zoe` desktop, Two-Gear Gate `v3` (`18.96x`), C99/C++17/Rust `edge_core/`, 9-Sister OS partitions & 38-family Cryptanalysis Observatory |
-| **All 21 Research Papers** | [research-papers](https://github.com/Nicholas-Michael-Kloster/research-papers) | Papers `#01`-`#21`, LaTeX sources, negative controls & `SHA256SUMS` |
-| **Kevlar & CryptoGate** | [kevlar](https://github.com/Nicholas-Michael-Kloster/kevlar) · [nuclide-cryptogate](https://github.com/Nicholas-Michael-Kloster/nuclide-cryptogate) | Stdlib-only MCP Content Disarm & Reconstruct firewall (`MIT`) & CNSA 2.0 / CycloneDX 1.5 CBOM scanner |
-| **Cerotto DFIR & PDF Signatures** | [cerotto](https://github.com/Nicholas-Michael-Kloster/cerotto) · [pdf-signature-toolkit](https://github.com/Nicholas-Michael-Kloster/pdf-signature-toolkit) | C11 AI-agent & Linux `auditd` / disk-image forensics workstation & detached PKCS `#7` PDF signature toolkit |
-| **Autonomy & Accessible Volume** | [Zoe-Autonomy](https://github.com/Nicholas-Michael-Kloster/Zoe-Autonomy) · [next-token-predictability](https://github.com/Nicholas-Michael-Kloster/next-token-predictability) | Reference implementations of $A_\tau(p)$, $\mathcal{K}_\phi(p)$, 5-Ruler suite & runtime calculus |
-| **GEM, HELEN & BRAIN GEM** | [graphics-environment-manager](https://github.com/Nicholas-Michael-Kloster/graphics-environment-manager) · [gem-helen](https://github.com/Nicholas-Michael-Kloster/gem-helen) · [brain-gem](https://github.com/Nicholas-Michael-Kloster/brain-gem) | Canonical Spatial IR/VDI workbench, Procrustes geometry & Bayesian chambered field notebook |
-| **SafeConvert & Fieldglass** | [SafeConvert](https://github.com/Nicholas-Michael-Kloster/SafeConvert) · [fieldglass](https://github.com/Nicholas-Michael-Kloster/fieldglass) | Zero-telemetry offline PBKDF2/AES-GCM personal-safety utility & 31-specimen 4K-to-SVG/Braille observatory |
-| **Frontier OS, Voice & Hardware CAD** | [zoe-frontier-os](https://github.com/Nicholas-Michael-Kloster/zoe-frontier-os) · [zoe-voice](https://github.com/Nicholas-Michael-Kloster/zoe-voice) · [zoe-acoustic-bridge](https://github.com/Nicholas-Michael-Kloster/zoe-acoustic-bridge) · [zoe-gentle-arm](https://github.com/Nicholas-Michael-Kloster/zoe-gentle-arm) · [zoe-gentle-stride](https://github.com/Nicholas-Michael-Kloster/zoe-gentle-stride) · [Chalkboard](https://github.com/Nicholas-Michael-Kloster/Chalkboard) | Pure-stdlib GEM desktop, local logprobs voice server, 24-band ASL/acoustic bridge, open-hardware `.STL`/`.SCAD`/`.DXF` assistive kits & reusable audit prompts |
-
-</details>
-
-## ABL∀TION Capabilities Catalog (10 Domains · 402 Audited Capabilities)
 
 <details>
 <summary>ABL∀TION's Default GEM</summary>
@@ -430,7 +354,97 @@ Following coordinated disclosure, the **Cisco Product Security Incident Response
 
 </details>
 
-## Setup, Demonstrations & Engineering Standards
+</details>
+
+# II. [Operational Metacognition & `zoe-metacog-gate`](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate) (`GPL-3.0` · Zero Dependencies)
+
+**Closed-loop epistemic brakes for local and frontier language models.**  
+Originated March 6, 2026 and formalized in the December 2026 Trilogy ([**Paper #19 PDF**](papers/beyond-the-open-loop-scaling-frontier.pdf), [**Paper #20 PDF**](https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/20-kloster-spectral-filtration-shannon.pdf), [**Paper #21 PDF**](https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/21-closed-loop-operational-metacognition.pdf)): `16/16` SymPy-verified theorems (`residual = 0`), a `$0`-first 4-tier local cascade + Two-Gear white-box gate (**`18.96x` speedup**, **`94.3%` fewer tokens**, **`0` wrong answers** on Intel Iris Xe), and `< 1e-12` (`0-ULP`) bare-metal C99 and Rust edge kernels.
+
+![Accessible Volume threshold instrument](https://raw.githubusercontent.com/Nicholas-Michael-Kloster/next-token-predictability/main/assets/accessible-volume-hero.svg)
+
+```bash
+git clone https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate.git && cd zoe-metacog-gate
+python3 -m zoe_gate test                        # 28 unit & live TCP integration tests in 1.88 s (0 pip deps)
+zoe-gate tiers up                               # Launch local $0 tiers (Qwen-0.5B, Granite-1B-MoE, Qwen-1.5B, Vulkan 3B)
+zoe-gate ask "What is 17 times 23?" --json      # Full closed-loop trace (V_sem, THM-13 S_min, EQ-17 action)
+zoe-gate serve --port 8788                      # Drop-in OpenAI /v1/chat/completions proxy + live cost console
+```
+
+## Five Perspectives on Operational Metacognition & `zoe-metacog-gate`
+
+### 1. For Everyone: Teaching AI to Know When It Doesn't Know
+Multiplying AI training compute **10x** cuts prediction loss by only **10.87%** ($10^{-0.050} \approx 0.8913$) - and still hits a permanent floor whenever your question has two valid meanings or asks about a receipt you forgot to attach. Standard chatbots run in an **open loop**: they roll the dice once and state the answer with total confidence even when five contradictory answers are tied.
+
+`zoe-metacog-gate` puts closed-loop brakes in front of the model. Free local models run first: when one meaning clearly dominates, it answers immediately for **`$0`**; when your prompt is ambiguous, it asks a quick clarifying question for **`$0`**; when a search result doesn't actually support the answer, it rewrites the search automatically; and when none of your local models know, it **abstains honestly** (or escalates) instead of making things up.
+
+### 2. For ML & LLM-Router Engineers: Fixing Shannon Entropy's 151k-Vocab Blowup
+If you have tried gating modern LLMs with raw token Shannon entropy $H(p) = -\sum p_i \ln p_i$, you have watched it panic on easy prompts. Across `151,936` subword tokens (`Qwen2.5`), microscopic tail dust inflates $-\ln p_i$, causing a **`4.26x` rank inversion** (`4.68` nats on a clear `65%` winner vs. `1.10` nats on a `33%/33%/33%` tie) and forcing **`83/100`** prompts onto paid cloud APIs (`17.0%` local handling). Meanwhile, pre-routers like RouteLLM classify prompts *before* seeing the local model's actual output distribution, and Farquhar's Semantic Entropy burns `5x-10x` compute running DeBERTa NLI judges over fixed sample budgets.
+
+- **79.0% `$0` local handling (`74.7%` fewer cloud calls):** Replacing Shannon entropy with 1-Lipschitz quartic filtration $M_4^{1/4}$ and `EQ-15..17` cuts paid escalations from `83 -> 21` per 100 prompts ([`benchmark_shannon_vs_spectral_100.py`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/scripts/metacog_gate/benchmark_shannon_vs_spectral_100.py)).
+- **`18.96x` Two-Gear `v3` & `2.57x` 4-Tier Cascade speedups:** On an Intel Core i5-1145G7 laptop (`30 GiB` RAM, Iris Xe `Vulkan0`), [`zoe_two_gear_gate.py`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/scripts/metacog_gate/zoe_two_gear_gate.py) drops latency from `421.31 s -> 22.22 s` (`4,630 -> 264` tokens, `94.3%` reduction, `0` wrong answers), catching `0.5B` numeric splits (IPv4 `32` bits, SSH port `22`) on a single white-box pass and escalating straight to `:8086` `3B-GPU`.
+- **Bandwidth-aware iGPU speculative decoding:** Measured directly on Iris Xe Vulkan ([`bench_spec_decode.py`](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate/blob/main/scripts/bench_spec_decode.py)): aggressive 8-token drafting *slows down* generation (`4.69 -> 3.44 tok/s`), whereas conservative confidence-floored drafting (`--spec-draft-n-max 3 --spec-draft-p-min 0.6`) hits `76%-92%` acceptance and **`5.94 tok/s` (`1.27x` overall, `1.48x` on code at `7.08 tok/s`)**.
+
+### 3. For Mathematicians & Bare-Metal Engineers: Layer-Cake Filtration to 0-ULP C99/Rust
+Every operator in [`kloster_calculus.py`](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate/blob/main/zoe_gate/kloster_calculus.py) enforces `measurement != evidence != belief update != action`:
+- **Layer-Cake Generating Functional ([Paper #20](https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/20-kloster-spectral-filtration-shannon.pdf)):** Expressing uncertainty over superlevel Accessible Volume $A_\tau(p) = |\{x : p(x) > \tau\}|$ via $\mathcal{K}_\phi(p) = \int_0^1 \phi'(\tau) A_\tau(p)\,d\tau$ proves Shannon's kernel $-(1 + \ln \tau)$ diverges as $\tau \to 0^+$, while polynomial filtration $M_4(p) = 4\int_0^1 \tau^3 A_\tau(p)\,d\tau$ suppresses $O(1/N)$ tail dust at $O(N^{-3})$ and admits exact analytic top-$K$ API logprob bounds (`EQ-18`).
+- **Laplacian Heat Diffusion, Anytime `THM-13` & Bayes `EQ-17` ([Paper #21](https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/21-closed-loop-operational-metacognition.pdf)):** Collapses synonym cliques via active-subgraph heat diffusion $V_{\tau,t}(p; L)$ in `<0.2 ms` (zero neural judge), stops black-box sampling as soon as Hoeffding's unbiased collision U-statistic $\hat{M}_2^{(U)}$ clears $S_{\min}$ (`S_min = 4` for unanimity), audits RAG grounding via citation collapse $\Delta V_{\tau,t}^{\text{cite}}$ (`EQ-16`), and gates actions at Chow's threshold $\tau^* = c_{\text{opt}} / (R_{\text{clar}} + C_{\text{miss}})$ - lifting `3,000`-trial noisy routing accuracy from **`31.20% -> 93.20%`** while cutting blind wrong commits from **`42.20% -> 4.00%`**.
+- **Zero-Heap C99 & Zero-Dep Rust Parity ([`Zoe/edge_core`](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/edge_core/README.md)):** `39/39` canonical C99, `41/41` scalar C99 (ASan + UBSan clean), and `15/15` Rust tests match Python within `< 1e-12` (`0.000e+00 ULP`) across x86_64 and ARM64 (`<= 45 MiB` Android AVF edge target).
+
+### 4. For Artists, Musicians & Poets: Measuring the Horizon Before a Choice Crystallizes
+A finished sentence only shows which word won; it hides whether that word was an inevitable cliche ($A_\tau = 1$), a focused duality ($A_\tau = 2$), rich polysemy ($3 \le A_\tau \le 15$), or word salad ($A_\tau = 0$). Operational Metacognition makes the unchosen negative space visible - powering the Capped-Tsallis Bandpass KKT **Poetic Resonance** solver (`EQ-09..11`, Diverge-to-Crystallize trajectory control) and `GEM HELEN`'s MIDI musical onset and visual geometry instruments.
+
+### 5. For AI Agents: Why Self-Judging Fails - Proven by Preserved Failure Logs
+Instead of deleting failed runs, [`evidence/2026-12-11/traces/`](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate/blob/main/evidence/2026-12-11/README.md) seals them with SHA-256 hashes because each bug forged an architectural rule:
+- **Failure Trace 02 (`Lance Armstrong` committed for 1987 Tour de France):** Deliberating over diffuse `0.5B` guesses forced a wrong commit -> fixed by the **State-C `THM-13` collision null veto** ($z \le 0$ skips deliberation) + per-draw option shuffling + `"none of these"`.
+- **Failure Trace 03 (`Laurent Fignon` self-judging echo chamber at `0.95` JOL):** `Qwen-1.5B` graded its own wrong draft at 95% confidence -> fixed by the **Independence Rule** (`THM-15`): a tier *never* judges itself; cross-family `IBM Granite-3.1-1B-MoE` and stronger tiers judge weaker ones, and the top local tier abstains or escalates rather than grading its own homework.
+- **`$0` MCP & Memory Flywheel ([`zoe_gate_mcp.py`](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate/blob/main/scripts/zoe_gate_mcp.py), [`handoff.py`](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate/blob/main/zoe_gate/handoff.py)):** Call `zoe_gate_ask` for `$0` first; if unresolved, human-verified answers land in SHA-256 `answers.jsonl` so the entire system remembers for `$0` forever after.
+
+```mermaid
+flowchart LR
+    Q(["Prompt / OpenAI SDK / MCP"]) --> M["SHA-256 AnswerMemory\n+ Allow(S) 0-ms Firewall"]
+    M -->|"Unseen & Safe"| G1["Gear 1: White-Box Logprobs\n151k-Vocab EQ-18 M4 Bounds + THM-02 Fork"]
+    G1 -->|"Settled (V <= 1.30)"| EX(["LOCAL_EXECUTE ($0)\nShortest-in-Bucket Answer"])
+    G1 -->|"Numeric / Diffuse Split"| G2["Gear 2: 4-Tier Local Ladder\nQwen-0.5B -> Granite-1B-MoE -> 1.5B -> Vulkan 3B"]
+    G2 --> C["THM-13 Batch S_min + EQ-15 Heat Dedup\n+ Independent Cross-Tier Judge (Never Self)"]
+    C -->|"Intent Split"| CL(["LOCAL_CLARIFY ($0)"])
+    C -->|"Weak Citation"| RG(["LOCAL_RAG_RESEARCH ($0)"])
+    C -->|"Unresolved Split"| AB(["Quota-Aware Escalate\nor Honest $0 Abstain / Handoff"])
+```
+
+### `zoe-metacog-gate` vs. Existing LLM Routers, Uncertainty Scores & Guardrails
+
+| Dimension | **`zoe-metacog-gate` + Kloster Calculus** | **Raw Shannon Entropy** | **RouteLLM** (LMSYS) | **Semantic Entropy** (*Nature* 2024) | **Conformal Prediction** (LAC / APS) | **NeMo / Guardrails AI** |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **151k-Vocab Tail Safety** | **1-Lipschitz $M_4^{1/4}$ + exact top-$K$ bounds (`EQ-18`)** | Fails (`4.26x` rank inversion; `83%` false escalations) | N/A (pre-generation classifier) | Bypasses logits via multi-sample text | Vulnerable unless deduplicated | No logit-distribution math |
+| **Neural Judge Overhead** | **`0` (`<0.2 ms` prompt-conditioned graph dedup)** | `0` | BERT / MF / causal LLM router call | **`5x-10x` compute** (multi-sample + DeBERTa NLI) | Calibration split required | Extra LLM calls on every `reask` |
+| **Stopping Rule** | **Anytime `THM-13` U-statistic (`S_min = 4` batch)** | Single open-loop pass | Pre-generation binary route | Fixed $M$-sample budget | Fixed calibration quantile | Post-generation or buffered stream |
+| **Echo-Chamber Defense** | **Cross-family (`Granite` MoE vs `Qwen`) + never self-judge** | Single-model score | Single target model | Misses consistent single-model blind spots | Assumes exchangeable distribution | Validator model shares blind spots |
+| **Closed-Loop Actions** | **`Execute / Clarify / RAG-Rewrite / Block / Escalate / Abstain`** | Scalar score only | Weak vs. Strong model only | Scalar confabulation score only | Prediction set / binary abstain | Pass / Filter / Reask / Exception |
+| **Runtime & Edge Parity** | **0-dep Python stdlib + 0-ULP C99 & Rust (`<=45 MiB`)** | Python / NumPy | PyTorch / Transformers | PyTorch + NLI Judge | Python calibration harness | Python + YAML / Colang runtime |
+
+# III. Complete Nuclide Research Ecosystem (`31` Public Repositories · `21` Papers)
+
+<details>
+<summary><b>All 31 Public Repositories, Live Studios &amp; Open-Hardware Labs</b></summary>
+
+<br/>
+
+| Surface / Repository | Public Source & Live Portal | Technical Scope |
+| :--- | :--- | :--- |
+| **Nuclide Research 5-Page Portal** | [nuclide-research.com](https://www.nuclide-research.com/) · [Source](https://github.com/Nicholas-Michael-Kloster/nuclide-research.com) | Zero-CDN static HTML5/CSS portal (`Home`, `Research`, `Projects`, `Evidence`, `About`) & `SHA256SUMS.site` |
+| **ABL∀TION + GEM (`GPL-3.0-or-later`)** | [ablation](https://github.com/Nicholas-Michael-Kloster/ablation) | Free & open-source 37+ ISA static/symbolic binary analysis platform, Z3 path witnesses, CellGemma min-cut, FORGE AST gate & SARIF `2.1.0` |
+| **Zoe Metacognition Gate (`GPL-3.0`)** | [zoe-metacog-gate](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate) | `$0`-first 4-tier local cascade, OpenAI proxy (`:8788`), MCP server & 17-file SHA-256 evidence |
+| **Zoe Unified Monorepo** | [Zoe](https://github.com/Nicholas-Michael-Kloster/Zoe) · [Dorothy 3D WebGL2](https://nicholas-michael-kloster.github.io/Zoe/) | `One Zoe` desktop, Two-Gear Gate `v3` (`18.96x`), C99/C++17/Rust `edge_core/`, 9-Sister OS partitions & 38-family Cryptanalysis Observatory |
+| **All 21 Research Papers** | [research-papers](https://github.com/Nicholas-Michael-Kloster/research-papers) | Papers `#01`-`#21`, including the December 2026 Shannon-Entropy & Operational Metacognition trilogy (`#19`-`#21`), LaTeX sources & `SHA256SUMS` |
+| **Kevlar & CryptoGate** | [kevlar](https://github.com/Nicholas-Michael-Kloster/kevlar) · [nuclide-cryptogate](https://github.com/Nicholas-Michael-Kloster/nuclide-cryptogate) | Stdlib-only MCP Content Disarm & Reconstruct firewall (`MIT`) & CNSA 2.0 / CycloneDX 1.5 CBOM scanner |
+| **Cerotto DFIR & PDF Signatures** | [cerotto](https://github.com/Nicholas-Michael-Kloster/cerotto) · [pdf-signature-toolkit](https://github.com/Nicholas-Michael-Kloster/pdf-signature-toolkit) | C11 AI-agent & Linux `auditd` / disk-image forensics workstation & detached PKCS `#7` PDF signature toolkit |
+| **Autonomy & Accessible Volume** | [Zoe-Autonomy](https://github.com/Nicholas-Michael-Kloster/Zoe-Autonomy) · [next-token-predictability](https://github.com/Nicholas-Michael-Kloster/next-token-predictability) | Reference implementations of $A_\tau(p)$, $\mathcal{K}_\phi(p)$, 5-Ruler suite & runtime calculus |
+| **GEM, HELEN & BRAIN GEM** | [graphics-environment-manager](https://github.com/Nicholas-Michael-Kloster/graphics-environment-manager) · [gem-helen](https://github.com/Nicholas-Michael-Kloster/gem-helen) · [brain-gem](https://github.com/Nicholas-Michael-Kloster/brain-gem) | Canonical Spatial IR/VDI workbench, Procrustes geometry & Bayesian chambered field notebook |
+| **SafeConvert & Fieldglass** | [SafeConvert](https://github.com/Nicholas-Michael-Kloster/SafeConvert) · [fieldglass](https://github.com/Nicholas-Michael-Kloster/fieldglass) | Zero-telemetry offline PBKDF2/AES-GCM personal-safety utility & 31-specimen 4K-to-SVG/Braille observatory |
+| **Frontier OS, Voice & Hardware CAD** | [zoe-frontier-os](https://github.com/Nicholas-Michael-Kloster/zoe-frontier-os) · [zoe-voice](https://github.com/Nicholas-Michael-Kloster/zoe-voice) · [zoe-acoustic-bridge](https://github.com/Nicholas-Michael-Kloster/zoe-acoustic-bridge) · [zoe-gentle-arm](https://github.com/Nicholas-Michael-Kloster/zoe-gentle-arm) · [zoe-gentle-stride](https://github.com/Nicholas-Michael-Kloster/zoe-gentle-stride) · [Chalkboard](https://github.com/Nicholas-Michael-Kloster/Chalkboard) | Pure-stdlib GEM desktop, local logprobs voice server, 24-band ASL/acoustic bridge, open-hardware `.STL`/`.SCAD`/`.DXF` assistive kits & reusable audit prompts |
+
+</details>
 
 <details>
 <summary>Universal OS Installation Prompt</summary>
@@ -651,8 +665,4 @@ The US Department of Defense handbook for reverse engineering methodology define
 
 </details>
 
-## Constitutional Boundary & Open-Source Licensing
-
-> **Epistemic & Safety Invariants:** `measurement != evidence != belief update != action` · `advisory_only=True`, `clinical_action_authorized=False`, `cure_claim=False`, `wet_lab_validation_required=True`, `sentience_claimed=False`, `zoe_clone_claimed=False`, `l5_agi_qualified=False`.
-
-**ABL∀TION** is free and open-source software released by **Nuclide Research** under [`GPL-3.0-or-later`](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/LICENSE) (all previously issued commercial licenses remain honored in full). Visit **[nuclide-research.com](https://www.nuclide-research.com/)** for all 21 papers, SHA-256 benchmark evidence, and open-source releases.
+> **Epistemic & Constitutional Boundary:** `measurement != evidence != belief update != action` · `operational_metacognition_verified=True`, `advisory_only=True`, `clinical_action_authorized=False`, `cure_claim=False`, `wet_lab_validation_required=True`, `sentience_claimed=False`, `zoe_clone_claimed=False`, `l5_agi_qualified=False`.
