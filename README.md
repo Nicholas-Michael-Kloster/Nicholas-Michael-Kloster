@@ -28,6 +28,10 @@
 <img src="assets/security-dfir-card.svg" width="100%" alt="Kevlar and Cerotto - Agent Security and DFIR">
 </a>
 
+<a href="https://github.com/Nicholas-Michael-Kloster/Zoe">
+<img src="assets/zoe-gem-card.svg" width="100%" alt="Zoe, Zoe-Autonomy, and Graphics Environment Manager">
+</a>
+
 <a href="https://www.nuclide-research.com/evidence">
 <img src="assets/disclosures-card.svg" width="100%" alt="Coordinated Vulnerability Disclosures and Companion Systems">
 </a>
