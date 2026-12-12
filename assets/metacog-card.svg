@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 272" width="880" height="272" role="img" aria-label="Operational Metacognition and zoe-metacog-gate">
+  <rect x="0.5" y="0.5" width="879" height="271" rx="14" fill="#0E1012" stroke="#222B33" stroke-width="1"/>
+  <rect x="28" y="26" width="146" height="24" rx="5" fill="#15252E" stroke="#2E6E86" stroke-width="0.8"/>
+  <text x="101" y="42" text-anchor="middle" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.2">02 · AI CONTROL</text>
+
+  <rect x="688" y="26" width="164" height="24" rx="5" fill="#161B20" stroke="#2C3640" stroke-width="0.8"/>
+  <text x="770" y="42" text-anchor="middle" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600">0 DEPS · C99 / RUST</text>
+
+  <text x="28" y="84" fill="#E9E3D3" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="24" font-weight="700" letter-spacing="0.3">Operational Metacognition &amp; zoe-metacog-gate</text>
+  <text x="28" y="110" fill="#A3B0BC" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5">Replaces divergent large-vocab Shannon entropy with 1-Lipschitz spectral filtration and a $0 local 4-tier cascade.</text>
+
+  <!-- Left: Visual Bar Comparison (151,936-Vocab Live Router) -->
+  <g transform="translate(28, 132)">
+    <rect x="0" y="0" width="430" height="112" rx="9" fill="#14191E" stroke="#202A33"/>
+    <text x="16" y="24" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600">$0 LOCAL ROUTING ON 151,936-VOCAB QWEN2.5 (100 PROMPTS)</text>
+
+    <text x="16" y="52" fill="#8C9BA8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">Raw Shannon Entropy</text>
+    <rect x="158" y="40" width="210" height="14" rx="4" fill="#1D242C"/>
+    <rect x="158" y="40" width="36" height="14" rx="4" fill="#4E5D6C"/>
+    <text x="378" y="52" fill="#8C9BA8" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12">17%</text>
+
+    <text x="16" y="84" fill="#E9E3D3" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" font-weight="600">Closed-Loop Gate</text>
+    <rect x="158" y="72" width="210" height="14" rx="4" fill="#1D242C"/>
+    <rect x="158" y="72" width="166" height="14" rx="4" fill="#53A4C2"/>
+    <text x="378" y="84" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="700">79%</text>
+
+    <text x="16" y="103" fill="#6E7E8D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.5">Cloud calls cut 74.7% (83 -&gt; 21) · 16/16 SymPy proofs</text>
+  </g>
+
+  <!-- Right: 2x2 Hardware Metrics -->
+  <g transform="translate(474, 132)">
+    <rect x="0" y="0" width="182" height="51" rx="9" fill="#14191E" stroke="#202A33"/>
+    <text x="14" y="23" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="18" font-weight="700">18.96x</text>
+    <text x="14" y="41" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5">Two-Gear v3 speedup</text>
+
+    <rect x="196" y="0" width="182" height="51" rx="9" fill="#14191E" stroke="#202A33"/>
+    <text x="210" y="23" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="18" font-weight="700">94.3%</text>
+    <text x="210" y="41" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5">Fewer local tokens</text>
+
+    <rect x="0" y="61" width="182" height="51" rx="9" fill="#14191E" stroke="#202A33"/>
+    <text x="14" y="84" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="18" font-weight="700">0 Wrong</text>
+    <text x="14" y="102" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5">Abstains on 1987 split</text>
+
+    <rect x="196" y="61" width="182" height="51" rx="9" fill="#14191E" stroke="#202A33"/>
+    <text x="210" y="84" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="18" font-weight="700">&lt; 1e-12</text>
+    <text x="210" y="102" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5">0-ULP C99 &amp; Rust parity</text>
+  </g>
+</svg>
