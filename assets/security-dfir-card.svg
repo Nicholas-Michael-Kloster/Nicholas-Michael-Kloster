@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 258" width="880" height="258" role="img" aria-label="Kevlar and Cerotto - Agent Security and DFIR">
+  <rect x="0.5" y="0.5" width="879" height="257" rx="14" fill="#0E1012" stroke="#222B33" stroke-width="1"/>
+  <rect x="28" y="26" width="184" height="24" rx="5" fill="#15252E" stroke="#2E6E86" stroke-width="0.8"/>
+  <text x="120" y="42" text-anchor="middle" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.2">03 · SECURITY &amp; DFIR</text>
+
+  <rect x="676" y="26" width="176" height="24" rx="5" fill="#161B20" stroke="#2C3640" stroke-width="0.8"/>
+  <text x="764" y="42" text-anchor="middle" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600">PYTHON STDLIB + C11</text>
+
+  <text x="28" y="84" fill="#E9E3D3" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="24" font-weight="700" letter-spacing="0.4">Kevlar &amp; Cerotto</text>
+  <text x="28" y="110" fill="#A3B0BC" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5">Zero-dependency MCP Content Disarm &amp; Reconstruction proxy paired with a C11 agent, auditd, and disk DFIR engine.</text>
+
+  <g transform="translate(28, 132)">
+    <rect x="0" y="0" width="196" height="68" rx="9" fill="#14191E" stroke="#202A33"/>
+    <text x="16" y="28" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">43.6 µs</text>
+    <text x="16" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">MCP tools/list CDR &amp; lock</text>
+
+    <rect x="209" y="0" width="196" height="68" rx="9" fill="#14191E" stroke="#202A33"/>
+    <text x="225" y="28" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">62 + 17</text>
+    <text x="225" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">CDR &amp; outbound DLP rules</text>
+
+    <rect x="418" y="0" width="196" height="68" rx="9" fill="#14191E" stroke="#202A33"/>
+    <text x="434" y="28" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">1.18 MB</text>
+    <text x="434" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">Stripped C11 DFIR binary</text>
+
+    <rect x="627" y="0" width="197" height="68" rx="9" fill="#14191E" stroke="#202A33"/>
+    <text x="643" y="28" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">GEMSEAL</text>
+    <text x="643" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">Inotify vault &amp; TSK/E01</text>
+  </g>
+
+  <text x="28" y="232" fill="#6E7E8D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5">LOOP: MCP tools/list CDR  -&gt;  Registry Lock  -&gt;  Egress DLP  -&gt;  JSONL + auditd + TSK  -&gt;  Cited Case Report</text>
+</svg>
