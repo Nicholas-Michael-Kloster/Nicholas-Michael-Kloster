@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 258" width="880" height="258" role="img" aria-label="Zoe, Zoe-Autonomy, and Graphics Environment Manager">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 258" width="880" height="258" role="img" aria-label="02 - Zoe Local AI Workstation and 23-Zapp Mobile Companion">
   <rect x="0.5" y="0.5" width="879" height="257" rx="14" fill="#0E1012" stroke="#222B33" stroke-width="1"/>
-  <rect x="28" y="26" width="198" height="24" rx="5" fill="#15252E" stroke="#2E6E86" stroke-width="0.8"/>
-  <text x="127" y="42" text-anchor="middle" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.2">04 · RUNTIME &amp; SPATIAL OS</text>
+  <rect x="28" y="26" width="234" height="24" rx="5" fill="#15252E" stroke="#2E6E86" stroke-width="0.8"/>
+  <text x="145" y="42" text-anchor="middle" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.2">02 · FREE LOCAL AI &amp; MOBILE</text>
 
   <rect x="646" y="26" width="206" height="24" rx="5" fill="#161B20" stroke="#2C3640" stroke-width="0.8"/>
-  <text x="749" y="42" text-anchor="middle" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600">$0 QWEN4 1M · C99 / GTK3</text>
+  <text x="749" y="42" text-anchor="middle" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600">PUBLIC REPO · $0.00 GPL-3.0</text>
 
-  <text x="28" y="84" fill="#E9E3D3" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="24" font-weight="700" letter-spacing="0.3">Zoe, Zoe-Autonomy &amp; GEM</text>
-  <text x="28" y="110" fill="#A3B0BC" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5">Self-governing local-first AI runtime, 32-model stdlib router (Qwen4-35B-A3B 1M MTP), C99/Rust kernels, and GEM workbenches.</text>
+  <text x="28" y="84" fill="#E9E3D3" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="24" font-weight="700" letter-spacing="0.3">Zoe Workstation, 23-Zapp Mobile &amp; Brain Observatory</text>
+  <text x="28" y="110" fill="#A3B0BC" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5">Free local-first AI runtime, 32-model stdlib router (Qwen4-35B-A3B 1M MTP), Android/iOS Swift 6 companion, and 3D brain atlas.</text>
 
   <g transform="translate(28, 132)">
     <rect x="0" y="0" width="196" height="68" rx="9" fill="#14191E" stroke="#202A33"/>
@@ -15,17 +15,17 @@
     <text x="16" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">Qwen4-35B-A3B dflash MTP</text>
 
     <rect x="209" y="0" width="196" height="68" rx="9" fill="#14191E" stroke="#202A33"/>
-    <text x="225" y="28" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">91.3%</text>
-    <text x="225" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">Partition tokens saved</text>
+    <text x="225" y="28" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">23 Zapps</text>
+    <text x="225" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">Offline Android &amp; iOS Swift 6</text>
 
     <rect x="418" y="0" width="196" height="68" rx="9" fill="#14191E" stroke="#202A33"/>
-    <text x="434" y="28" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">80 / 80</text>
-    <text x="434" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">C99 ASan/UBSan edge checks</text>
+    <text x="434" y="28" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">91.26%</text>
+    <text x="434" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">Paper #26 min-cut token slice</text>
 
     <rect x="627" y="0" width="197" height="68" rx="9" fill="#14191E" stroke="#202A33"/>
-    <text x="643" y="28" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">71.24 / s</text>
-    <text x="643" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">Event-causal loop (0 FP)</text>
+    <text x="643" y="28" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">112,001</text>
+    <text x="643" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">MNI152 3D cortical vertices</text>
   </g>
 
-  <text x="28" y="232" fill="#6E7E8D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5">FIREWALL: White-Box top_logprobs A_tau / Phi_4  -&gt;  Min-Cut Crux Slice  -&gt;  Value &amp; 0600 Guard  -&gt;  GEM Spatial IR / VDI</text>
+  <text x="28" y="232" fill="#6E7E8D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5">CONSTITUTIONAL INVARIANTS: advisory_only=True · sentience_claimed=False · cost=$0.00 · loopback_only=True</text>
 </svg>

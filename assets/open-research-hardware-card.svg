@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 258" width="880" height="258" role="img" aria-label="03 - 39 Research Papers, SafeConvert, GEM SDK, and Open Hardware">
+  <rect x="0.5" y="0.5" width="879" height="257" rx="14" fill="#0E1012" stroke="#222B33" stroke-width="1"/>
+  <rect x="28" y="26" width="268" height="24" rx="5" fill="#15252E" stroke="#2E6E86" stroke-width="0.8"/>
+  <text x="162" y="42" text-anchor="middle" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.2">03 · OPEN PAPERS, SDK &amp; HARDWARE</text>
+
+  <rect x="638" y="26" width="214" height="24" rx="5" fill="#161B20" stroke="#2C3640" stroke-width="0.8"/>
+  <text x="745" y="42" text-anchor="middle" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600">PUBLIC REPOS · LATEX / GTK / CAD</text>
+
+  <text x="28" y="84" fill="#E9E3D3" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="24" font-weight="700" letter-spacing="0.3">39 Research Papers, SafeConvert, GEM SDK &amp; Maison Zoe</text>
+  <text x="28" y="110" fill="#A3B0BC" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5">Open LaTeX monographs (#01-#39), zero-internet personal-safety app, native GTK/Cairo spatial SDK, and assistive exoskeleton CAD.</text>
+
+  <g transform="translate(28, 132)">
+    <rect x="0" y="0" width="196" height="68" rx="9" fill="#14191E" stroke="#202A33"/>
+    <text x="16" y="28" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">39 Papers</text>
+    <text x="16" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">NISTIR 8367 &amp; 16 SymPy proofs</text>
+
+    <rect x="209" y="0" width="196" height="68" rx="9" fill="#14191E" stroke="#202A33"/>
+    <text x="225" y="28" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">SafeConvert</text>
+    <text x="225" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">0-network humanitarian app</text>
+
+    <rect x="418" y="0" width="196" height="68" rx="9" fill="#14191E" stroke="#202A33"/>
+    <text x="434" y="28" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">GEM SDK</text>
+    <text x="434" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">GTK/Cairo stereo &amp; Bayes lab</text>
+
+    <rect x="627" y="0" width="197" height="68" rx="9" fill="#14191E" stroke="#202A33"/>
+    <text x="643" y="28" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="20" font-weight="700">Maison Zoe</text>
+    <text x="643" y="50" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">Assistive exoskeleton CAD</text>
+  </g>
+
+  <text x="28" y="232" fill="#6E7E8D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5">OPEN REPOSITORIES: research-papers · SafeConvert · graphics-environment-manager · maison-zoe-hardware</text>
+</svg>

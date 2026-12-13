@@ -1,15 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 272" width="880" height="272" role="img" aria-label="Operational Metacognition and zoe-metacog-gate">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 272" width="880" height="272" role="img" aria-label="01 - Operational Metacognition and zoe-metacog-gate">
   <rect x="0.5" y="0.5" width="879" height="271" rx="14" fill="#0E1012" stroke="#222B33" stroke-width="1"/>
-  <rect x="28" y="26" width="146" height="24" rx="5" fill="#15252E" stroke="#2E6E86" stroke-width="0.8"/>
-  <text x="101" y="42" text-anchor="middle" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.2">02 · AI CONTROL</text>
+  <rect x="28" y="26" width="232" height="24" rx="5" fill="#15252E" stroke="#2E6E86" stroke-width="0.8"/>
+  <text x="144" y="42" text-anchor="middle" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.2">01 · OPERATIONAL METACOGNITION</text>
 
-  <rect x="688" y="26" width="164" height="24" rx="5" fill="#161B20" stroke="#2C3640" stroke-width="0.8"/>
-  <text x="770" y="42" text-anchor="middle" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600">0 DEPS · C99 / RUST</text>
+  <rect x="646" y="26" width="206" height="24" rx="5" fill="#161B20" stroke="#2C3640" stroke-width="0.8"/>
+  <text x="749" y="42" text-anchor="middle" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600">PUBLIC REPO · PY / C99 / RUST</text>
 
   <text x="28" y="84" fill="#E9E3D3" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="24" font-weight="700" letter-spacing="0.3">Operational Metacognition &amp; zoe-metacog-gate</text>
-  <text x="28" y="110" fill="#A3B0BC" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5">Replaces divergent large-vocab Shannon entropy with 1-Lipschitz spectral filtration and a $0 local 4-tier cascade.</text>
+  <text x="28" y="110" fill="#A3B0BC" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5">Zero-dependency uncertainty gate replacing divergent large-vocab Shannon entropy with 1-Lipschitz spectral filtration.</text>
 
-  <!-- Left: Visual Bar Comparison (151,936-Vocab Live Router) -->
   <g transform="translate(28, 132)">
     <rect x="0" y="0" width="430" height="112" rx="9" fill="#14191E" stroke="#202A33"/>
     <text x="16" y="24" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600">$0 LOCAL ROUTING ON 151,936-VOCAB QWEN2.5 (100 PROMPTS)</text>
@@ -27,7 +26,6 @@
     <text x="16" y="103" fill="#6E7E8D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.5">Cloud calls cut 74.7% (83 -&gt; 21) · 16/16 SymPy proofs</text>
   </g>
 
-  <!-- Right: 2x2 Hardware Metrics -->
   <g transform="translate(474, 132)">
     <rect x="0" y="0" width="182" height="51" rx="9" fill="#14191E" stroke="#202A33"/>
     <text x="14" y="23" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="18" font-weight="700">18.96x</text>
