@@ -1,38 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 196" width="880" height="196" role="img" aria-label="Nicholas Michael Kloster - Nuclide Research Open Engineering Portfolio">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 204" width="880" height="204" role="img" aria-label="Nicholas Michael Kloster - Nuclide Research Open Engineering Portfolio">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0E1012"/>
-      <stop offset="100%" stop-color="#13181D"/>
+      <stop offset="0%" stop-color="#070709"/>
+      <stop offset="55%" stop-color="#0E1012"/>
+      <stop offset="100%" stop-color="#12181E"/>
     </linearGradient>
     <linearGradient id="topRule" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#2E6E86" stop-opacity="0.95"/>
-      <stop offset="50%" stop-color="#53A4C2" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#E9E3D3" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#53A4C2" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#E9E3D3" stop-opacity="0.25"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="879" height="195" rx="14" fill="url(#bgGrad)" stroke="#222B33" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="879" height="203" rx="14" fill="url(#bgGrad)" stroke="#222B33" stroke-width="1"/>
   <rect x="1" y="1" width="878" height="2" rx="1" fill="url(#topRule)"/>
 
-  <g>
-    <ellipse cx="106.0" cy="98.0" rx="66.70" ry="24.65" fill="none" stroke="#2E6E86" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="63.90" ry="27.45" fill="none" stroke="#33768F" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="61.09" ry="30.26" fill="none" stroke="#397D97" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="58.29" ry="33.06" fill="none" stroke="#3E85A0" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="55.49" ry="35.86" fill="none" stroke="#438DA8" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="52.68" ry="38.67" fill="none" stroke="#4995B1" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="49.88" ry="41.47" fill="none" stroke="#4E9CB9" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="47.08" ry="44.27" fill="none" stroke="#53A4C2" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="44.27" ry="47.08" fill="none" stroke="#60ACC7" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="41.47" ry="49.88" fill="none" stroke="#73B4C9" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="38.67" ry="52.68" fill="none" stroke="#87BCCA" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="35.86" ry="55.49" fill="none" stroke="#9BC4CC" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="33.06" ry="58.29" fill="none" stroke="#AECBCE" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="30.26" ry="61.09" fill="none" stroke="#C2D3D0" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="27.45" ry="63.90" fill="none" stroke="#D5DBD1" stroke-width="1.35" stroke-opacity="0.92"/>
-    <ellipse cx="106.0" cy="98.0" rx="24.65" ry="66.70" fill="none" stroke="#E9E3D3" stroke-width="1.35" stroke-opacity="0.92"/>
+  <g transform="translate(34, 30) scale(0.144)" fill="none" stroke-width="8.8">
+    <ellipse cx="500" cy="500" rx="460.00" ry="170.00" stroke="#2E6E86"/>
+    <ellipse cx="500" cy="500" rx="440.67" ry="189.33" stroke="#33768F"/>
+    <ellipse cx="500" cy="500" rx="421.33" ry="208.67" stroke="#397D97"/>
+    <ellipse cx="500" cy="500" rx="402.00" ry="228.00" stroke="#3E85A0"/>
+    <ellipse cx="500" cy="500" rx="382.67" ry="247.33" stroke="#438DA8"/>
+    <ellipse cx="500" cy="500" rx="363.33" ry="266.67" stroke="#4995B1"/>
+    <ellipse cx="500" cy="500" rx="344.00" ry="286.00" stroke="#4E9CB9"/>
+    <ellipse cx="500" cy="500" rx="324.67" ry="305.33" stroke="#53A4C2"/>
+    <ellipse cx="500" cy="500" rx="305.33" ry="324.67" stroke="#60ACC7"/>
+    <ellipse cx="500" cy="500" rx="286.00" ry="344.00" stroke="#73B4C9"/>
+    <ellipse cx="500" cy="500" rx="266.67" ry="363.33" stroke="#87BCCA"/>
+    <ellipse cx="500" cy="500" rx="247.33" ry="382.67" stroke="#9BC4CC"/>
+    <ellipse cx="500" cy="500" rx="228.00" ry="402.00" stroke="#AECBCE"/>
+    <ellipse cx="500" cy="500" rx="208.67" ry="421.33" stroke="#C2D3D0"/>
+    <ellipse cx="500" cy="500" rx="189.33" ry="440.67" stroke="#D5DBD1"/>
+    <ellipse cx="500" cy="500" rx="170.00" ry="460.00" stroke="#E9E3D3"/>
   </g>
 
-  <text x="206" y="72" fill="#7CC4D8" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="600" letter-spacing="3.0">NUCLIDE RESEARCH · OPEN PORTFOLIO</text>
-  <text x="204" y="112" fill="#E9E3D3" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="33" font-weight="700" letter-spacing="0.5">Nicholas Michael Kloster</text>
-  <text x="206" y="142" fill="#9AA7B2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14">Operational Metacognition · Free Zoe Local AI · 39 Research Papers · Open Hardware &amp; Published CVEs</text>
+  <text x="206" y="68" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="600" letter-spacing="3.0">NUCLIDE RESEARCH · ASTROIDAL CAUSTIC FLEET</text>
+  <text x="204" y="108" fill="#E9E3D3" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="33" font-weight="700" letter-spacing="0.5">Nicholas Michael Kloster</text>
+  <text x="206" y="138" fill="#A3B0BC" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14">Operational Metacognition · Free Zoe Local AI · 39 Research Papers · Open Hardware &amp; 6 Published CVEs</text>
+  <text x="206" y="166" fill="#87BCCA" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5">8 Public Active Repos on GitHub · Commercial Perpetual Releases Exclusively at nuclide-research.com/ablation</text>
 </svg>

@@ -10,7 +10,7 @@
   <text x="28" y="110" fill="#A3B0BC" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="14.5">Zero-dependency uncertainty gate replacing divergent large-vocab Shannon entropy with 1-Lipschitz spectral filtration.</text>
 
   <g transform="translate(28, 132)">
-    <rect x="0" y="0" width="430" height="112" rx="9" fill="#14191E" stroke="#202A33"/>
+    <rect x="0" y="0" width="430" height="112" rx="9" fill="#070709" stroke="#202A33"/>
     <text x="16" y="24" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600">$0 LOCAL ROUTING ON 151,936-VOCAB QWEN2.5 (100 PROMPTS)</text>
 
     <text x="16" y="52" fill="#8C9BA8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">Raw Shannon Entropy</text>
@@ -27,19 +27,19 @@
   </g>
 
   <g transform="translate(474, 132)">
-    <rect x="0" y="0" width="182" height="51" rx="9" fill="#14191E" stroke="#202A33"/>
+    <rect x="0" y="0" width="182" height="51" rx="9" fill="#070709" stroke="#202A33"/>
     <text x="14" y="23" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="18" font-weight="700">18.96x</text>
     <text x="14" y="41" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5">Two-Gear Gate speedup</text>
 
-    <rect x="196" y="0" width="182" height="51" rx="9" fill="#14191E" stroke="#202A33"/>
+    <rect x="196" y="0" width="182" height="51" rx="9" fill="#070709" stroke="#202A33"/>
     <text x="210" y="23" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="18" font-weight="700">94.3%</text>
     <text x="210" y="41" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5">Fewer local tokens</text>
 
-    <rect x="0" y="61" width="182" height="51" rx="9" fill="#14191E" stroke="#202A33"/>
+    <rect x="0" y="61" width="182" height="51" rx="9" fill="#070709" stroke="#202A33"/>
     <text x="14" y="84" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="18" font-weight="700">0 Wrong</text>
     <text x="14" y="102" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5">Abstains on 1987 split</text>
 
-    <rect x="196" y="61" width="182" height="51" rx="9" fill="#14191E" stroke="#202A33"/>
+    <rect x="196" y="61" width="182" height="51" rx="9" fill="#070709" stroke="#202A33"/>
     <text x="210" y="84" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="18" font-weight="700">&lt; 1e-12</text>
     <text x="210" y="102" fill="#7F8E9B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5">0-ULP C99 &amp; Rust parity</text>
   </g>
