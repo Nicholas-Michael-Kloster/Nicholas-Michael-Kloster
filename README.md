@@ -5,10 +5,7 @@
 </a>
 
 <p>
-<img src="https://img.shields.io/badge/public%20fleet-8%20active%20repos-53A4C2?style=flat-square&labelColor=0E1012" alt="8 public active repositories">
-<img src="https://img.shields.io/badge/commercial%20releases-6%20perpetual%20suites-E9E3D3?style=flat-square&labelColor=0E1012" alt="6 commercial perpetual suites">
-<img src="https://img.shields.io/badge/monographs-39%20open%20papers-53A4C2?style=flat-square&labelColor=0E1012" alt="39 open monographs">
-<img src="https://img.shields.io/badge/disclosures-6%20CVEs%20(CVSS%209.0)-2E6E86?style=flat-square&labelColor=0E1012" alt="6 CVEs up to CVSS 9.0">
+  <img src="https://komarev.com/ghpvc/?username=Ablation-Tool&color=grey" alt="Profile views">
 </p>
 
 <p>
