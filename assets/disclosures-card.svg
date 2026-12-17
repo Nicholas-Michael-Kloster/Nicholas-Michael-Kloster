@@ -1,56 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-label="04 - Coordinated Vulnerability Disclosures and Public GitHub Portfolio">
-  <rect x="0.5" y="0.5" width="879" height="249" rx="14" fill="#0E1012" stroke="#222B33" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 274" width="880" height="274" role="img" aria-label="05 - Coordinated Vulnerability Disclosures and 34 Public Repositories">
+  <defs>
+    <clipPath id="clip05">
+      <rect x="0.5" y="0.5" width="879" height="273" rx="14"/>
+    </clipPath>
+    <linearGradient id="bg05" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0D10"/>
+      <stop offset="100%" stop-color="#11161C"/>
+    </linearGradient>
+    <linearGradient id="rule05" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2E6E86" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#53A4C2" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#E9E3D3" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
 
-  <text x="28" y="38" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" letter-spacing="1.6">04 · COORDINATED VULNERABILITY DISCLOSURES</text>
+  <g clip-path="url(#clip05)">
+    <rect x="0" y="0" width="880" height="274" fill="url(#bg05)"/>
+    <rect x="0" y="0" width="880" height="3" fill="url(#rule05)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="273" rx="14" fill="none" stroke="#222B33" stroke-width="1"/>
+
+  <text x="28" y="38" fill="#63B5D4" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" letter-spacing="1.5">05 · COORDINATED VULNERABILITY DISCLOSURES</text>
 
   <g font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12">
-    <text x="28" y="68" fill="#E9E3D3" font-weight="700">CVE-2026-76420</text>
-    <text x="150" y="68" fill="#9AA7B2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>Cisco FMC Peer Impersonation</text>
-    <text x="426" y="68" text-anchor="end" fill="#E07A88" font-weight="700">9.0 CRIT</text>
+    <circle cx="32" cy="68" r="3.2" fill="#E07A88"/>
+    <text x="44" y="72" fill="#E9E3D3" font-weight="700">CVE-2026-76420</text>
+    <text x="164" y="72" fill="#A9B6C2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>Cisco FMC Peer Impersonation</text>
+    <text x="428" y="72" text-anchor="end" fill="#E07A88" font-weight="700">9.0 CRIT</text>
 
-    <text x="28" y="96" fill="#E9E3D3" font-weight="700">CVE-2025-4364</text>
-    <text x="150" y="96" fill="#9AA7B2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>CISA ICS (ICSA-25-140-11)</text>
-    <text x="426" y="96" text-anchor="end" fill="#E9C46A" font-weight="700">8.7 HIGH</text>
+    <circle cx="32" cy="99" r="3.2" fill="#E9C46A"/>
+    <text x="44" y="103" fill="#E9E3D3" font-weight="700">CVE-2025-4364</text>
+    <text x="164" y="103" fill="#A9B6C2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>CISA ICS (ICSA-25-140-11)</text>
+    <text x="428" y="103" text-anchor="end" fill="#E9C46A" font-weight="700">8.7 HIGH</text>
 
-    <text x="28" y="124" fill="#E9E3D3" font-weight="700">CVE-2026-76412</text>
-    <text x="150" y="124" fill="#9AA7B2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>Cisco FMC Root Priv-Esc</text>
-    <text x="426" y="124" text-anchor="end" fill="#E9C46A" font-weight="700">8.5 HIGH</text>
+    <circle cx="32" cy="130" r="3.2" fill="#E9C46A"/>
+    <text x="44" y="134" fill="#E9E3D3" font-weight="700">CVE-2026-76412</text>
+    <text x="164" y="134" fill="#A9B6C2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>Cisco FMC Root Priv-Esc</text>
+    <text x="428" y="134" text-anchor="end" fill="#E9C46A" font-weight="700">8.5 HIGH</text>
 
-    <text x="28" y="152" fill="#E9E3D3" font-weight="700">CVE-2026-76413</text>
-    <text x="150" y="152" fill="#9AA7B2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>Cisco FMC SSO Token Forgery</text>
-    <text x="426" y="152" text-anchor="end" fill="#E9C46A" font-weight="700">8.5 HIGH</text>
+    <circle cx="32" cy="161" r="3.2" fill="#E9C46A"/>
+    <text x="44" y="165" fill="#E9E3D3" font-weight="700">CVE-2026-76413</text>
+    <text x="164" y="165" fill="#A9B6C2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>Cisco FMC SSO Token Forgery</text>
+    <text x="428" y="165" text-anchor="end" fill="#E9C46A" font-weight="700">8.5 HIGH</text>
 
-    <text x="28" y="180" fill="#E9E3D3" font-weight="700">CVE-2026-76447</text>
-    <text x="150" y="180" fill="#9AA7B2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>Cisco ISE OCSP Auth Bypass</text>
-    <text x="426" y="180" text-anchor="end" fill="#53A4C2" font-weight="600">5.3 MED</text>
+    <circle cx="32" cy="192" r="3.2" fill="#63B5D4"/>
+    <text x="44" y="196" fill="#E9E3D3" font-weight="700">CVE-2026-76447</text>
+    <text x="164" y="196" fill="#A9B6C2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>Cisco ISE OCSP Auth Bypass</text>
+    <text x="428" y="196" text-anchor="end" fill="#63B5D4" font-weight="600">5.3 MED</text>
 
-    <text x="28" y="208" fill="#E9E3D3" font-weight="700">CVE-2026-20241</text>
-    <text x="150" y="208" fill="#9AA7B2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>Cisco ISE (+4 Hardening Credits)</text>
-    <text x="426" y="208" text-anchor="end" fill="#53A4C2" font-weight="600">5.3 MED</text>
+    <circle cx="32" cy="223" r="3.2" fill="#63B5D4"/>
+    <text x="44" y="227" fill="#E9E3D3" font-weight="700">CVE-2026-20241</text>
+    <text x="164" y="227" fill="#A9B6C2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif'>Cisco ISE (+4 Hardening Credits)</text>
+    <text x="428" y="227" text-anchor="end" fill="#63B5D4" font-weight="600">5.3 MED</text>
   </g>
 
-  <line x1="444" y1="26" x2="444" y2="226" stroke="#202A33" stroke-width="1"/>
+  <line x1="446" y1="24" x2="446" y2="250" stroke="#202A33" stroke-width="1"/>
 
-  <text x="470" y="38" fill="#53A4C2" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" letter-spacing="1.6">PUBLIC ACTIVE FLEET (8 OPEN REPOS)</text>
+  <text x="468" y="38" fill="#63B5D4" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="600" letter-spacing="1.5">PUBLIC GITHUB FLEET (34 REPOS · 16 ACTIVE)</text>
 
-  <g transform="translate(470, 54)">
-    <rect x="0" y="0" width="382" height="36" rx="7" fill="#070709" stroke="#202A33"/>
-    <text x="14" y="23" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="700">Zoe</text>
-    <text x="108" y="23" fill="#9AA7B2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5">32-model local AI runtime &amp; 23-Zapp mobile</text>
+  <g transform="translate(468, 54)">
+    <rect x="0" y="0" width="384" height="39" rx="7" fill="#070709" stroke="#202A33"/>
+    <text x="14" y="24" fill="#63B5D4" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="700">AI &amp; Spine (4)</text>
+    <text x="136" y="24" fill="#B0BDC8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">Zoe, metacog-gate, zoe-aza, frontier-os</text>
 
-    <rect x="0" y="42" width="382" height="36" rx="7" fill="#070709" stroke="#202A33"/>
-    <text x="14" y="65" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="700">metacog-gate</text>
-    <text x="118" y="65" fill="#9AA7B2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5">Zero-dep Python, C99 &amp; Rust uncertainty gate</text>
+    <rect x="0" y="45" width="384" height="39" rx="7" fill="#070709" stroke="#202A33"/>
+    <text x="14" y="69" fill="#E9C46A" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="700">Security (5)</text>
+    <text x="136" y="69" fill="#B0BDC8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">ablation, workbench, kevlar, cerotto, cbom</text>
 
-    <rect x="0" y="84" width="382" height="36" rx="7" fill="#070709" stroke="#202A33"/>
-    <text x="14" y="107" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="700">39 Papers</text>
-    <text x="108" y="107" fill="#9AA7B2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5">Open LaTeX (#01-#39), SHA-384 &amp; failure logs</text>
+    <rect x="0" y="90" width="384" height="39" rx="7" fill="#070709" stroke="#202A33"/>
+    <text x="14" y="114" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="700">Research (3)</text>
+    <text x="136" y="114" fill="#B0BDC8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">research-papers, fieldglass, GEM SDK</text>
 
-    <rect x="0" y="126" width="382" height="36" rx="7" fill="#070709" stroke="#202A33"/>
-    <text x="14" y="149" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12.5" font-weight="700">SafeConvert</text>
-    <text x="108" y="149" fill="#9AA7B2" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12.5">+ GEM SDK, Maison Zoe CAD &amp; Web Portal</text>
+    <rect x="0" y="135" width="384" height="39" rx="7" fill="#070709" stroke="#202A33"/>
+    <text x="14" y="159" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="12" font-weight="700">Safety/CAD (4)</text>
+    <text x="136" y="159" fill="#B0BDC8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12">SafeConvert, maison-zoe, portal &amp; hub</text>
 
-    <rect x="0" y="168" width="382" height="22" rx="5" fill="#15252E" stroke="#2E6E86" stroke-width="0.8"/>
-    <text x="191" y="183" text-anchor="middle" fill="#87BCCA" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.5">6 Commercial Perpetual Releases -> nuclide-research.com/ablation</text>
+    <rect x="0" y="182" width="384" height="24" rx="5" fill="#14242D" stroke="#2E6E86" stroke-width="0.9"/>
+    <text x="192" y="198" text-anchor="middle" fill="#9AD0E4" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.2">+ 18 Public Reference Archives · www.nuclide-research.com</text>
   </g>
 </svg>

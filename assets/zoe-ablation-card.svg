@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 304" width="880" height="304" role="img" aria-label="03 - Zoe Local AI Workstation and ABLATION Security Suite">
+  <defs>
+    <clipPath id="clip03">
+      <rect x="0.5" y="0.5" width="879" height="303" rx="14"/>
+    </clipPath>
+    <linearGradient id="bg03" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0D10"/>
+      <stop offset="100%" stop-color="#11161C"/>
+    </linearGradient>
+    <linearGradient id="rule03" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2E6E86" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#53A4C2" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#E9E3D3" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#clip03)">
+    <rect x="0" y="0" width="880" height="304" fill="url(#bg03)"/>
+    <rect x="0" y="0" width="880" height="3" fill="url(#rule03)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="303" rx="14" fill="none" stroke="#222B33" stroke-width="1"/>
+
+  <rect x="28" y="24" width="286" height="24" rx="5" fill="#14242D" stroke="#2E6E86" stroke-width="0.9"/>
+  <text x="171" y="40" text-anchor="middle" fill="#63B5D4" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.2">03 · FLAGSHIP OPEN-SOURCE SUITES</text>
+
+  <rect x="614" y="24" width="238" height="24" rx="5" fill="#151B21" stroke="#2C3843" stroke-width="0.9"/>
+  <text x="733" y="40" text-anchor="middle" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600">NOW ALL PUBLIC ON GITHUB</text>
+
+  <text x="28" y="80" fill="#E9E3D3" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="24" font-weight="700" letter-spacing="0.2">Zoe Local AI Workstation &amp; ABLATION Security Suite</text>
+
+  <g transform="translate(28, 100)">
+    <rect x="0" y="0" width="402" height="162" rx="10" fill="#070709" stroke="#202A33"/>
+    <text x="18" y="26" fill="#63B5D4" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="700" letter-spacing="1.2">ZOE RUNTIME, MOBILE &amp; BRAIN ATLAS</text>
+    <text x="18" y="49" fill="#B0BDC8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13">Local-first 32-model router (Qwen4-35B-A3B 1M MTP),</text>
+    <text x="18" y="67" fill="#B0BDC8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13">12/12 loopback stack, 23-Zapp Android/iOS companion.</text>
+
+    <rect x="18" y="84" width="114" height="44" rx="7" fill="#10161D" stroke="#23303B"/>
+    <text x="30" y="103" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="14" font-weight="700">1M Ctx</text>
+    <text x="30" y="119" fill="#9AA8B5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5">Qwen4 dflash</text>
+
+    <rect x="142" y="84" width="116" height="44" rx="7" fill="#10161D" stroke="#23303B"/>
+    <text x="154" y="103" fill="#63B5D4" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="14" font-weight="700">23 Zapps</text>
+    <text x="154" y="119" fill="#9AA8B5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5">Android &amp; Swift 6</text>
+
+    <rect x="268" y="84" width="116" height="44" rx="7" fill="#10161D" stroke="#23303B"/>
+    <text x="280" y="103" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="14" font-weight="700">112,001</text>
+    <text x="280" y="119" fill="#9AA8B5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5">MNI152 vertices</text>
+
+    <text x="18" y="148" fill="#8C9BA8" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11">REPOS: Zoe · zoe-aza · zoe-frontier-os</text>
+
+    <rect x="422" y="0" width="402" height="162" rx="10" fill="#070709" stroke="#202A33"/>
+    <text x="440" y="26" fill="#E9C46A" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="700" letter-spacing="1.2">ABLATION &amp; NUCLIDE SECURITY SUITE</text>
+    <text x="440" y="49" fill="#B0BDC8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13">AI-assisted reverse engineering across CPUs, ECUs &amp; VMs,</text>
+    <text x="440" y="67" fill="#B0BDC8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13">MCP proxy firewall, C11/GTK3 DFIR, and CNSA 2.0 CBOM.</text>
+
+    <rect x="440" y="84" width="114" height="44" rx="7" fill="#10161D" stroke="#23303B"/>
+    <text x="452" y="103" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="14" font-weight="700">37+ ISAs</text>
+    <text x="452" y="119" fill="#9AA8B5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5">ABLATION AIARE</text>
+
+    <rect x="564" y="84" width="116" height="44" rx="7" fill="#10161D" stroke="#23303B"/>
+    <text x="576" y="103" fill="#63B5D4" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="14" font-weight="700">MCP CDR</text>
+    <text x="576" y="119" fill="#9AA8B5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5">Kevlar firewall</text>
+
+    <rect x="690" y="84" width="116" height="44" rx="7" fill="#10161D" stroke="#23303B"/>
+    <text x="702" y="103" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="14" font-weight="700">C11 DFIR</text>
+    <text x="702" y="119" fill="#9AA8B5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5">Cerotto &amp; CBOM</text>
+
+    <text x="440" y="148" fill="#8C9BA8" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11">REPOS: ablation · nuclide-workbench · kevlar · cerotto</text>
+  </g>
+
+  <text x="28" y="286" fill="#8C9BA8" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.2">CONSTITUTIONAL INVARIANTS: advisory_only=True · sentience_claimed=False · zero_telemetry=True · loopback_only=True</text>
+</svg>
