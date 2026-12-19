@@ -1,72 +1,104 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 304" width="880" height="304" role="img" aria-label="03 - Zoe Local AI Workstation and ABLATION Security Suite">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 348" width="880" height="348" role="img" aria-label="03 - Zoe Local AI Workstation and ABLATION v3.0 Security Suite">
   <defs>
-    <clipPath id="clip03">
-      <rect x="0.5" y="0.5" width="879" height="303" rx="14"/>
-    </clipPath>
-    <linearGradient id="bg03" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B0D10"/>
-      <stop offset="100%" stop-color="#11161C"/>
-    </linearGradient>
-    <linearGradient id="rule03" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#2E6E86" stop-opacity="0.9"/>
-      <stop offset="50%" stop-color="#53A4C2" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#E9E3D3" stop-opacity="0.22"/>
-    </linearGradient>
+    <pattern id="desk_suites" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#007878"/>
+      <rect x="0" y="0" width="2" height="2" fill="#006B6B"/>
+      <rect x="2" y="2" width="2" height="2" fill="#006B6B"/>
+    </pattern>
+    <pattern id="hatch_suites" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF"/>
+      <rect x="0" y="0" width="1" height="1" fill="#969387"/>
+      <rect x="2" y="2" width="1" height="1" fill="#969387"/>
+    </pattern>
   </defs>
 
-  <g clip-path="url(#clip03)">
-    <rect x="0" y="0" width="880" height="304" fill="url(#bg03)"/>
-    <rect x="0" y="0" width="880" height="3" fill="url(#rule03)"/>
-  </g>
-  <rect x="0.5" y="0.5" width="879" height="303" rx="14" fill="none" stroke="#222B33" stroke-width="1"/>
+  <!-- Authentic DRI GEM EGA Teal Stippled Desktop -->
+  <rect x="0" y="0" width="880" height="348" fill="url(#desk_suites)"/>
+  <rect x="0.5" y="0.5" width="879" height="347" fill="none" stroke="#000000" stroke-width="1"/>
 
-  <rect x="28" y="24" width="286" height="24" rx="5" fill="#14242D" stroke="#2E6E86" stroke-width="0.9"/>
-  <text x="171" y="40" text-anchor="middle" fill="#63B5D4" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600" letter-spacing="1.2">03 · FLAGSHIP OPEN-SOURCE SUITES</text>
+  <!-- Hard 1-bit GEM Window Drop Shadow -->
+  <rect x="19" y="17" width="848" height="322" fill="#000000"/>
 
-  <rect x="614" y="24" width="238" height="24" rx="5" fill="#151B21" stroke="#2C3843" stroke-width="0.9"/>
-  <text x="733" y="40" text-anchor="middle" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11" font-weight="600">NOW ALL PUBLIC ON GITHUB</text>
+  <!-- Active GEM Window Frame & Warm Paper Body -->
+  <rect x="14" y="12" width="848" height="322" fill="#FAF9F4" stroke="#000000" stroke-width="2"/>
 
-  <text x="28" y="80" fill="#E9E3D3" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="24" font-weight="700" letter-spacing="0.2">Zoe Local AI Workstation &amp; ABLATION Security Suite</text>
+  <!-- GEM Active Navy Titlebar -->
+  <rect x="15" y="13" width="846" height="26" fill="#000080"/>
+  <line x1="42" y1="19" x2="834" y2="19" stroke="#7CA4E8" stroke-width="1" opacity="0.65"/>
+  <line x1="42" y1="23" x2="834" y2="23" stroke="#7CA4E8" stroke-width="1" opacity="0.65"/>
+  <line x1="42" y1="27" x2="834" y2="27" stroke="#7CA4E8" stroke-width="1" opacity="0.65"/>
+  <line x1="42" y1="31" x2="834" y2="31" stroke="#7CA4E8" stroke-width="1" opacity="0.65"/>
 
-  <g transform="translate(28, 100)">
-    <rect x="0" y="0" width="402" height="162" rx="10" fill="#070709" stroke="#202A33"/>
-    <text x="18" y="26" fill="#63B5D4" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="700" letter-spacing="1.2">ZOE RUNTIME, MOBILE &amp; BRAIN ATLAS</text>
-    <text x="18" y="49" fill="#B0BDC8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13">Local-first 32-model router (Qwen4-35B-A3B 1M MTP),</text>
-    <text x="18" y="67" fill="#B0BDC8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13">12/12 loopback stack, 23-Zapp Android/iOS companion.</text>
+  <!-- Titlebar Centered Path Plate -->
+  <rect x="313.0" y="15" width="250.0" height="21" fill="#000080"/>
+  <text x="438.0" y="29.5" text-anchor="middle" fill="#FFFFFF" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="700" letter-spacing="0.5">D:\ZOE_AND_ABLATION_S104.APP</text>
 
-    <rect x="18" y="84" width="114" height="44" rx="7" fill="#10161D" stroke="#23303B"/>
-    <text x="30" y="103" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="14" font-weight="700">1M Ctx</text>
-    <text x="30" y="119" fill="#9AA8B5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5">Qwen4 dflash</text>
+  <!-- Left Close Gadget -->
+  <rect x="15" y="13" width="25" height="26" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <rect x="22" y="20" width="11" height="11" fill="none" stroke="#000000" stroke-width="1.5"/>
 
-    <rect x="142" y="84" width="116" height="44" rx="7" fill="#10161D" stroke="#23303B"/>
-    <text x="154" y="103" fill="#63B5D4" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="14" font-weight="700">23 Zapps</text>
-    <text x="154" y="119" fill="#9AA8B5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5">Android &amp; Swift 6</text>
+  <!-- Right Full/Zoom Gadget -->
+  <rect x="836" y="13" width="25" height="26" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <rect x="842" y="18" width="13" height="13" fill="none" stroke="#000000" stroke-width="1.5"/>
+  <rect x="842" y="18" width="7" height="7" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/>
 
-    <rect x="268" y="84" width="116" height="44" rx="7" fill="#10161D" stroke="#23303B"/>
-    <text x="280" y="103" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="14" font-weight="700">112,001</text>
-    <text x="280" y="119" fill="#9AA8B5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5">MNI152 vertices</text>
+  <!-- GEM Info Line -->
+  <rect x="15" y="39" width="846" height="22" fill="#ECEAE0"/>
+  <line x1="14" y1="39" x2="862" y2="39" stroke="#000000" stroke-width="1.5"/>
+  <line x1="14" y1="61" x2="862" y2="61" stroke="#000000" stroke-width="1.5"/>
+  <text x="26" y="53.5" fill="#11161D" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.2" font-weight="700">Session 104 Tool Gaps Closed (commit eac96b82) | zoe-doc-audit 100.00%</text>
+  <text x="850" y="53.5" text-anchor="end" fill="#005A5A" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.2" font-weight="700">100% PUBLIC ON GITHUB</text>
 
-    <text x="18" y="148" fill="#8C9BA8" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11">REPOS: Zoe · zoe-aza · zoe-frontier-os</text>
+  <!-- Right GEM Scroll Rail -->
+  <rect x="847" y="61" width="14" height="272" fill="url(#hatch_suites)"/>
+  <line x1="847" y1="61" x2="847" y2="333" stroke="#000000" stroke-width="1.5"/>
+  <rect x="847" y="61" width="14" height="14" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+  <polygon points="854,64.5 850.5,71 857.5,71" fill="#000000"/>
+  <rect x="847" y="319" width="14" height="14" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+  <polygon points="854,329.5 850.5,323 857.5,323" fill="#000000"/>
+  <rect x="848" y="159" width="12" height="82" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/>
 
-    <rect x="422" y="0" width="402" height="162" rx="10" fill="#070709" stroke="#202A33"/>
-    <text x="440" y="26" fill="#E9C46A" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.5" font-weight="700" letter-spacing="1.2">ABLATION &amp; NUCLIDE SECURITY SUITE</text>
-    <text x="440" y="49" fill="#B0BDC8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13">AI-assisted reverse engineering across CPUs, ECUs &amp; VMs,</text>
-    <text x="440" y="67" fill="#B0BDC8" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="13">MCP proxy firewall, C11/GTK3 DFIR, and CNSA 2.0 CBOM.</text>
-
-    <rect x="440" y="84" width="114" height="44" rx="7" fill="#10161D" stroke="#23303B"/>
-    <text x="452" y="103" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="14" font-weight="700">37+ ISAs</text>
-    <text x="452" y="119" fill="#9AA8B5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5">ABLATION AIARE</text>
-
-    <rect x="564" y="84" width="116" height="44" rx="7" fill="#10161D" stroke="#23303B"/>
-    <text x="576" y="103" fill="#63B5D4" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="14" font-weight="700">MCP CDR</text>
-    <text x="576" y="119" fill="#9AA8B5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5">Kevlar firewall</text>
-
-    <rect x="690" y="84" width="116" height="44" rx="7" fill="#10161D" stroke="#23303B"/>
-    <text x="702" y="103" fill="#E9E3D3" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="14" font-weight="700">C11 DFIR</text>
-    <text x="702" y="119" fill="#9AA8B5" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.5">Cerotto &amp; CBOM</text>
-
-    <text x="440" y="148" fill="#8C9BA8" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11">REPOS: ablation · nuclide-workbench · kevlar · cerotto</text>
-  </g>
-
-  <text x="28" y="286" fill="#8C9BA8" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="11.2">CONSTITUTIONAL INVARIANTS: advisory_only=True · sentience_claimed=False · zero_telemetry=True · loopback_only=True</text>
+  <!-- GEM Window Interior Content -->
+  <rect x="32.0" y="74.0" width="252.0" height="20.0" fill="#E3E9F8" stroke="#000080" stroke-width="1"/>
+  <text x="158.0" y="87.8" text-anchor="middle" fill="#000066" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="9.8" font-weight="700">03 · FLAGSHIP OPEN-SOURCE SUITES</text>
+  <rect x="592.0" y="74.0" width="240.0" height="20.0" fill="#D9F2E4" stroke="#0A6B50" stroke-width="1"/>
+  <text x="712.0" y="87.8" text-anchor="middle" fill="#064E3B" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="9.8" font-weight="700">ABLATION v2.97.0 · S104 GAPS CLOSED</text>
+  <text x="32" y="120" fill="#0B0E14" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="22" font-weight="800">Zoe &amp; The 9 Sisters + ABL&#8704;TION v3.0 Static Security Suite</text>
+  <rect x="34.0" y="136.0" width="392.0" height="162.0" fill="#000000"/>
+  <rect x="32.0" y="134.0" width="392.0" height="162.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <rect x="33" y="135" width="390" height="22" fill="#F3F1EA"/>
+  <line x1="32" y1="157" x2="424" y2="157" stroke="#000000" stroke-width="1"/>
+  <text x="44" y="150" fill="#000080" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.6" font-weight="700">E:\ZOE_9_SISTERS.APP  (LOCAL WORKSTATION)</text>
+  <text x="44" y="177" fill="#222934" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5">Local 32-model router (Qwen4-35B-A3B :8088 + Gemma4 :11434),</text>
+  <text x="44" y="194" fill="#222934" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5">12/12 loopback stack, 9-Sister Hex Council &amp; 23-Zapp mobile.</text>
+  <rect x="44" y="206" width="116" height="44" fill="#EAE7DE" stroke="#000000" stroke-width="1"/>
+  <text x="53" y="225" fill="#000080" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="13.2" font-weight="700">12 / 12</text>
+  <text x="53" y="241" fill="#434D5B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.0">Loopback stack</text>
+  <rect x="168" y="206" width="116" height="44" fill="#EAE7DE" stroke="#000000" stroke-width="1"/>
+  <text x="177" y="225" fill="#000080" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="13.2" font-weight="700">23 Zapps</text>
+  <text x="177" y="241" fill="#434D5B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.0">Android/Swift6</text>
+  <rect x="292" y="206" width="116" height="44" fill="#EAE7DE" stroke="#000000" stroke-width="1"/>
+  <text x="301" y="225" fill="#000080" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="13.2" font-weight="700">112,001</text>
+  <text x="301" y="241" fill="#434D5B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.0">MNI152 brain</text>
+  <text x="44" y="274" fill="#434D5B" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="9.4" font-weight="700">REPOS: Zoe · zoe-aza · zoe-frontier-os · zoe-metacog-gate</text>
+  <text x="44" y="289" fill="#064E3B" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="9.1" font-weight="700">GUARDS: SOM $DEBUG$ + sparse_evidence_guard -&gt; SPARC 0x6ff8</text>
+  <rect x="442.0" y="136.0" width="392.0" height="162.0" fill="#000000"/>
+  <rect x="440.0" y="134.0" width="392.0" height="162.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <rect x="441" y="135" width="390" height="22" fill="#F3F1EA"/>
+  <line x1="440" y1="157" x2="832" y2="157" stroke="#000000" stroke-width="1"/>
+  <text x="452" y="150" fill="#005A5A" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.6" font-weight="700">D:\ABLATION.PRG  (39+ ISAs · SESSION 104)</text>
+  <text x="452" y="177" fill="#222934" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5">Pure-stdlib multi-ISA RE + 6-layer cyber-physical analyzers,</text>
+  <text x="452" y="194" fill="#222934" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11.5">KEVLAR MCP CDR firewall, C11 CEROTTO DFIR &amp; CNSA 2.0 CBOM.</text>
+  <rect x="452" y="206" width="116" height="44" fill="#EAE7DE" stroke="#000000" stroke-width="1"/>
+  <text x="461" y="225" fill="#005A5A" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="13.2" font-weight="700">39+ ISAs</text>
+  <text x="461" y="241" fill="#434D5B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.0">646/646 tests</text>
+  <rect x="576" y="206" width="116" height="44" fill="#EAE7DE" stroke="#000000" stroke-width="1"/>
+  <text x="585" y="225" fill="#005A5A" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="13.2" font-weight="700">1 -> 384</text>
+  <text x="585" y="241" fill="#434D5B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.0">MIPS-IV N32</text>
+  <rect x="700" y="206" width="116" height="44" fill="#EAE7DE" stroke="#000000" stroke-width="1"/>
+  <text x="709" y="225" fill="#005A5A" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="13.2" font-weight="700">1 -> 107</text>
+  <text x="709" y="241" fill="#434D5B" font-family='ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10.0">PA-RISC CFGs</text>
+  <text x="452" y="274" fill="#434D5B" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="9.4" font-weight="700">REPOS: ablation · nuclide-workbench · kevlar · cerotto</text>
+  <text x="452" y="289" fill="#064E3B" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="9.1" font-weight="700">S104: m88k M88kDecoder 0-&gt;192 | ldap_init 3.64x | 85 tests</text>
+  <text x="32" y="318" fill="#434D5B" font-family='ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace' font-size="10.0" font-weight="700">CONSTITUTIONAL: advisory_only=True | clinical_action_authorized=False | sentience_claimed=False | zero_target_exec=True</text>
 </svg>
