@@ -13,11 +13,13 @@ Constitutional & Hygiene Guardrails:
 """
 from __future__ import annotations
 
+import re
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets"
+WOVEN_DIAMOND_SVG = Path("/home/cowboy/research/nuclide-research.com/assets/brand/gem-woven-diamond.svg")
 
 # Exact v51 Digital Research GEM OS EGA Teal palette from nuclide-research.com/luxury.css
 DESK_A = "#007878"
@@ -75,12 +77,37 @@ CAUSTIC_ELLIPSES = [
 ]
 
 
-def _caustic_group(tx: float, ty: float, scale: float, stroke_w: float = 9.5) -> str:
-    lines = [f'  <g transform="translate({tx:.2f}, {ty:.2f}) scale({scale:.4f})" fill="none" stroke-width="{stroke_w}">']
-    for rx, ry, col in CAUSTIC_ELLIPSES:
-        lines.append(f'    <ellipse cx="500" cy="500" rx="{rx:.2f}" ry="{ry:.2f}" stroke="{col}"/>')
-    lines.append("  </g>")
-    return "\n".join(lines)
+def _load_woven_diamond_path() -> str:
+    raw = WOVEN_DIAMOND_SVG.read_text(encoding="utf-8")
+    m = re.search(r'<path fill="#ffffff" d="([^"]+)"/>', raw)
+    assert m, f"Missing woven diamond path in {WOVEN_DIAMOND_SVG}"
+    return m.group(1)
+
+
+def _gem_woven_diamond_group(tx: float, ty: float, size: float) -> str:
+    scale = size / 256.0
+    path_d = _load_woven_diamond_path()
+    return (
+        f'  <g transform="translate({tx:.2f}, {ty:.2f}) scale({scale:.5f})">\n'
+        f'    <rect width="256" height="256" fill="{TITLE_BG}"/>\n'
+        f'    <path fill="#ffffff" d="{path_d}"/>\n'
+        f'  </g>'
+    )
+
+
+def _mini_gem_diamond(tx: float, ty: float, size: float) -> str:
+    """Crisp miniature GEM Woven Diamond emblem for the 20x20 top menu bar."""
+    s = size / 24.0
+    return (
+        f'  <g transform="translate({tx:.2f}, {ty:.2f}) scale({s:.4f})">\n'
+        f'    <rect width="24" height="24" fill="{TITLE_BG}"/>\n'
+        f'    <rect x="2.2" y="2.2" width="19.6" height="19.6" fill="#ffffff"/>\n'
+        f'    <polygon points="12,4.2 19.8,12 12,19.8 4.2,12" fill="none" stroke="{TITLE_BG}" stroke-width="1.35"/>\n'
+        f'    <ellipse cx="12" cy="12" rx="7.6" ry="3.6" fill="none" stroke="{TITLE_BG}" stroke-width="0.9"/>\n'
+        f'    <ellipse cx="12" cy="12" rx="3.6" ry="7.6" fill="none" stroke="{TITLE_BG}" stroke-width="0.9"/>\n'
+        f'    <ellipse cx="12" cy="12" rx="5.8" ry="5.8" fill="none" stroke="{TITLE_BG}" stroke-width="0.75"/>\n'
+        f'  </g>'
+    )
 
 
 def _gem_window_shell(
@@ -121,8 +148,7 @@ def _gem_window_shell(
   <!-- GEM Desktop Menu Bar -->
   <rect x="0" y="0" width="{width}" height="26" fill="{MENUBAR_BG}"/>
   <line x1="0" y1="26" x2="{width}" y2="26" stroke="{FRAME}" stroke-width="2"/>
-  <rect x="10" y="3" width="20" height="20" fill="{OBS_BG}" stroke="{FRAME}" stroke-width="1"/>
-{_caustic_group(11.5, 4.5, 0.017, stroke_w=14.0)}
+{_mini_gem_diamond(10.0, 3.0, 20.0)}
   <text x="38" y="17" fill="{INK}" font-family='{MONO}' font-size="11.5" font-weight="700">Desk   File   View   Options</text>
   <rect x="278" y="4" width="128" height="18" fill="{TITLE_BG}"/>
   <text x="342" y="16.5" text-anchor="middle" fill="{TITLE_INK}" font-family='{MONO}' font-size="10.5" font-weight="700">GEM OS MASTER</text>
@@ -230,11 +256,10 @@ def build_hero_card() -> str:
         body.append(f'  <rect x="{bx}" y="{by}" width="{bw}" height="26" fill="{bg}" stroke="{FRAME}" stroke-width="1.5"/>')
         body.append(f'  <text x="{bx + bw / 2:.1f}" y="{by + 16.5}" text-anchor="middle" fill="{fg}" font-family=\'{MONO}\' font-size="10.2" font-weight="700">{lbl}</text>')
 
-    # Right Clean Original 16-Curve Astroidal Caustic Observatory Box (ZERO dense moire diamond!)
+    # Right Clean Uncorrupted Digital Research GEM Woven Diamond Box (pixel-exact match to nuclide-research.com)
     body.append(_card_box(666, 98, 166, 150, fill=CARD_BG, border=FRAME, shadow=True))
-    body.append(f'  <rect x="691" y="108" width="116" height="116" fill="{OBS_BG}" stroke="{FRAME}" stroke-width="1.5"/>')
-    body.append(_caustic_group(698, 115, 0.102, stroke_w=10.5))
-    body.append(f'  <text x="749" y="239" text-anchor="middle" fill="{INK_MUTED}" font-family=\'{MONO}\' font-size="8.7" font-weight="700">16-CURVE CAUSTIC · GEM v51</text>')
+    body.append(_gem_woven_diamond_group(691.0, 107.0, 116.0))
+    body.append(f'  <text x="749" y="239" text-anchor="middle" fill="{INK_MUTED}" font-family=\'{MONO}\' font-size="8.4" font-weight="700">DRI GEM WOVEN DIAMOND · v51</text>')
 
     # 6 Verified Master Metric Counters (matching nuclide-research.com)
     metrics = [
