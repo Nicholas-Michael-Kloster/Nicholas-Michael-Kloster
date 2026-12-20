@@ -23,6 +23,7 @@
 
 <p>
 <b>EXECUTIVE PROOF DECKS (PPTX):</b>
+<a href="https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/zoe_ablation_ibm_re_session105_proof.pptx"><b>Session 105 6-Format RE (10 Slides)</b></a> ·
 <a href="https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/ablation_session104_tool_gaps_creation_proof.pptx"><b>Session 104 Tool Gaps (10 Slides)</b></a> ·
 <a href="https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/zoe_ablation_ibm_re_session103_proof.pptx"><b>Session 103 Multi-ISA (8 Slides)</b></a> ·
 <a href="https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/zoe_ablation_8book_inverse_spine_proof.pptx"><b>8-Book Inverse Spine (10 Slides)</b></a>
