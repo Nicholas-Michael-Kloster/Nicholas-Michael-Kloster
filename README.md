@@ -12,7 +12,7 @@
 <b>GEM:\ DESKTOP DRIVES:</b>
 <a href="https://www.nuclide-research.com/"><code>GEM:\ Desktop</code></a> ·
 <a href="https://www.nuclide-research.com/portfolio"><code>A:\ Portfolio</code></a> ·
-<a href="https://www.nuclide-research.com/projects"><code>B:\ 129 Repos</code></a> ·
+<a href="https://www.nuclide-research.com/projects"><code>B:\ 144 Programs</code></a> ·
 <a href="https://www.nuclide-research.com/ai-infra"><code>C:\ 515 AI/LLM</code></a> ·
 <a href="https://www.nuclide-research.com/ablation"><code>D:\ Ablation</code></a> ·
 <a href="https://www.nuclide-research.com/zoe"><code>E:\ Zoe 9-Sis</code></a> ·
@@ -23,9 +23,9 @@
 
 <p>
 <b>EXECUTIVE PROOF DECKS (PPTX):</b>
+<a href="https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/ablation_session106_tool_gaps_creation_proof.pptx"><b>Session 106 Tool Gaps (10 Slides)</b></a> ·
 <a href="https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/zoe_ablation_ibm_re_session105_proof.pptx"><b>Session 105 6-Format RE (10 Slides)</b></a> ·
 <a href="https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/ablation_session104_tool_gaps_creation_proof.pptx"><b>Session 104 Tool Gaps (10 Slides)</b></a> ·
-<a href="https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/zoe_ablation_ibm_re_session103_proof.pptx"><b>Session 103 Multi-ISA (8 Slides)</b></a> ·
 <a href="https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/docs/zoe_ablation_8book_inverse_spine_proof.pptx"><b>8-Book Inverse Spine (10 Slides)</b></a>
 </p>
 
@@ -37,8 +37,8 @@
 <a href="https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/25-shannon-entropy-technology-edition.pdf">Technology (#25)</a>
 </p>
 
-<a href="https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/evidence/ablation-session104-tool-gaps/SESSION104_REPORT.md">
-<img src="assets/inverse-spine-card.svg" width="100%" alt="01 - 7-Engine Deterministic Inverse Spine and Book #6 Nielson 1999 Proof">
+<a href="https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/evidence/ablation-session106/SESSION106_TOOL_GAPS_REPORT.md">
+<img src="assets/inverse-spine-card.svg" width="100%" alt="01 - 7-Engine Deterministic Inverse Spine and Session 106 Tool Gap Closures Proof">
 </a>
 
 <a href="https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate">
@@ -69,7 +69,7 @@ Nothing is for sale; all 34 public repositories are open on GitHub to inspect, a
 
 | Repository | Scope | Verified Highlights |
 | :--- | :--- | :--- |
-| **[Zoe](https://github.com/Nicholas-Michael-Kloster/Zoe)** | Local-first AI workstation, 9-Sister Honeycomb council, 32-model router (`Qwen4-35B-A3B` `:8088` + `gemma4:e4b` `:11434`), `7/7` inverse spine, [Dorothy 3D Brain](https://nicholas-michael-kloster.github.io/Zoe/), 23-Zapp Android/iOS Swift 6 companion | `96.28%` 30-task Merkle token cut (`16,255 -> 604`), `7,701x` MRK fold, `14.73x` Book #6 dominators, `54` persistent SHA-384 ledger rows (`49,668` baseline tokens saved at `0` cloud tok), `SHA256SUMS.orbit` `47/47 OK` |
+| **[Zoe](https://github.com/Nicholas-Michael-Kloster/Zoe)** | Local-first AI workstation, 9-Sister Honeycomb council, 27-model / 10-vendor local constellation (`Qwen4-35B-A3B` `:8088` + Google Gemma 4 / MedGemma 2 + Alibaba Qwen3-Coder / Qwen3.5 + NVIDIA Nemotron + OpenAI GPT-OSS + IBM Granite 4 + Mistral Ministral 3), `7/7` inverse spine, [Dorothy 3D Brain](https://nicholas-michael-kloster.github.io/Zoe/), 23-Zapp Android/iOS Swift 6 companion | `96.28%` 30-task Merkle token cut (`16,255 -> 604`), `7,701x` MRK fold, `14.73x` Book #6 dominators, `79` persistent SHA-384 ledger rows at `0` cloud tok, `30/30` model-hub tests, `SHA256SUMS.orbit` `47/47 OK` |
 | **[zoe-metacog-gate](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate)** | Zero-dependency Python, C99, and Rust uncertainty gate built on Kloster Accessible Volume `A_tau(p)` & `K_phi(p)` | `17% -> 79%` `$0` local routing on 151,936-vocab Qwen2.5, `18.96x` Two-Gear speedup, `94.3%` fewer local tokens, `< 1e-12` 0-ULP C99/Rust parity, `16/16` SymPy proofs (`0` residual) |
 | **[zoe-aza](https://github.com/Nicholas-Michael-Kloster/zoe-aza)** | Local acoustic telemetry, Creative Intelligence terminal, Flow Cinema Studio, and Operational Metacognition harness | Pure local execution with loopback telemetry and verifiable SHA-384 session logs |
 | **[zoe-frontier-os](https://github.com/Nicholas-Michael-Kloster/zoe-frontier-os)** | Side-by-side pure-stdlib security workstation environment (GEM presentation desk, ZoeMono font tool, 4 MB UMA airlock) | Zero external runtime dependencies; deterministic 9-Sister workflow routing |
@@ -78,7 +78,7 @@ Nothing is for sale; all 34 public repositories are open on GitHub to inspect, a
 
 | Repository | Scope | Verified Highlights |
 | :--- | :--- | :--- |
-| **[ablation](https://github.com/Nicholas-Michael-Kloster/ablation)** | ABLATION v3.0 + GEM static/symbolic RE framework (`v2.97.0`), `343+` passes, 6-layer cyber-physical analyzers, and `ablation zoe-re` neuro-symbolic pipeline | `39+` ISAs, `646/646` 6-layer tests, `142` pinned IBM-RE binaries (`diff=0`), Session 104 closed all 4 tool gaps ([docs](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/docs/reference-modules/session104-tool-gap-closures.md)): MIPS-IV N32 (`1 -> 384`), m88k `M88kDecoder` (`0 -> 192`), PA-RISC CFGs (`ldap_init` `1 -> 107` blocks, `3.64x` dom, `-96.4%` wl), `-91.19%` Book #6 SCC worklist cut, live `sparse_evidence_guard` |
+| **[ablation](https://github.com/Nicholas-Michael-Kloster/ablation)** | ABLATION v3.0 + GEM static/symbolic RE framework (`v2.98.0`), `343+` passes, 6-layer cyber-physical analyzers, `ablation zoe-re`, and 27-model local constellation | `39+` ISAs, `646/646` 6-layer tests, `110` Session 106 regression tests (`89b5f02d`), `164` pinned IBM-RE binaries (`diff=0`), Session 106 closed all 4 Session 105 gaps ([docs](https://github.com/Nicholas-Michael-Kloster/ablation/blob/main/docs/reference-modules/session106-tool-gap-closures.md)): Alpha ECOFF `.got` (`19,982 -> 69,379`, `+49,397` syms), XCOFF32 strings (`1 -> 3,362`, `3,362x`), `x86_16` ROM trampolines & `cs:` jump tables (`0 -> 88` edges, `1/4 -> 25/25`), and `re_pipeline` string recovery + live `sparse_evidence_guard` |
 | **[nuclide-workbench](https://github.com/Nicholas-Michael-Kloster/nuclide-workbench)** | Unified offline security CLI, loopback desktop workbench, and local-first Research Lab Vault (`nuclide lab`) | Combines `ablation`, `kevlar`, `cerotto`, `nuclide-cryptogate`, and `zoe-metacog-gate` with zero silent network egress |
 | **[kevlar](https://github.com/Nicholas-Michael-Kloster/kevlar)** | Fail-closed proxy firewall and Content Disarm & Reconstruction (CDR) layer for Model Context Protocol (MCP) | Static `mcp_config.json` auditing (`FW-001` through `FW-007`) and strict stdio mediation |
 | **[cerotto](https://github.com/Nicholas-Michael-Kloster/cerotto)** | Read-only forensic incident-response C11 core and native GTK3/Cairo investigation workbench | Versioned SQLite case store, `GEMSEAL v1` SHA-384 receipts, Linux `auditd` + raw disk + AI tool-call timelines |
@@ -98,7 +98,7 @@ Nothing is for sale; all 34 public repositories are open on GitHub to inspect, a
 | :--- | :--- | :--- |
 | **[SafeConvert](https://github.com/Nicholas-Michael-Kloster/SafeConvert)** | `$0.00` GPL-3.0 zero-network personal-safety utility disguised as a precision offline unit converter | Zero-internet Android APK, Apple Swift 6, Web PWA; `< 1 ms` Escape zeroization + SHA-256 proof vault + BLE Help Beacon |
 | **[maison-zoe-hardware](https://github.com/Nicholas-Michael-Kloster/maison-zoe-hardware)** | Consolidated open-hardware CAD monorepo for assistive exoskeletons, binocular optics, enclosures, and smart textiles | `109/109` geometry checks verified across all 5 assistive CAD packages (OpenSCAD, STL, DXF) |
-| **[nuclide-research.com](https://github.com/Nicholas-Michael-Kloster/nuclide-research.com)** | Digital Research GEM OS v51 Master Portfolio ([www.nuclide-research.com](https://www.nuclide-research.com/)) | Real 1985 DRI GEM WOFF2 fonts, `DESKHI.ICN` 1-bit icons, 3-monitor switcher (`Teal`/`SM124`/`CRT`), uncorrupted GEM Woven Diamond emblem, `129` repos, `515` AI/LLM findings, SHA-384 seal, `< 485 KB` zero-CDN Google Sites embeds |
+| **[nuclide-research.com](https://github.com/Nicholas-Michael-Kloster/nuclide-research.com)** | Digital Research GEM OS v51 Master Portfolio ([www.nuclide-research.com](https://www.nuclide-research.com/)) | Real 1985 DRI GEM WOFF2 fonts, `DESKHI.ICN` 1-bit icons, 3-monitor switcher (`Teal`/`SM124`/`CRT`), `144` Programs & Software (incl. `BARE` & `aimap`) with on-site inspector & direct Google Drive `.zip` downloads, dated & timed scrolling `Ablation Updates`, floating `ZOE` navigation agent, `515` AI/LLM findings, SHA-384 seal, `< 485 KB` zero-CDN Google Sites embeds |
 | **[Nicholas-Michael-Kloster](https://github.com/Nicholas-Michael-Kloster/Nicholas-Michael-Kloster)** | GitHub Profile Hub built with matching Digital Research GEM OS SVG desktop windows | Zero external fonts, scripts, or tracking beacons; deterministic pure-stdlib SVG generator |
 
 <details>
@@ -114,14 +114,14 @@ Nothing is for sale; all 34 public repositories are open on GitHub to inspect, a
 <summary><b><code>C:\VERIFY.BAT</code> - Reproduce Verified Proofs Locally ($0.00, No GPU Required)</b></summary>
 
 ```bash
-# 1. Verify the SHA-384 sealed 7-Engine Inverse-Reasoning Spine & Session 104 proofs (0 cloud tokens)
+# 1. Verify the SHA-384 sealed 7-Engine Inverse-Reasoning Spine & Session 106 proofs (0 cloud tokens)
 git clone https://github.com/Nicholas-Michael-Kloster/Zoe.git && cd Zoe
 python3 tools/run_inverse_spine_live_proof.py --verify
-(cd evidence/ablation-session104-tool-gaps && sha384sum -c SHA384SUMS.s104)
+(cd evidence/ablation-session106 && sha384sum -c SHA384SUMS.s106)
 
-# 2. Verify ABLATION Session 104 tool-gap closures (MIPS-IV N32, m88k, PA-RISC CFGs, enrichment/guards)
+# 2. Verify ABLATION Session 106 tool-gap closures & 27-model constellation (Alpha ECOFF .got, XCOFF32 strings, x86_16 ROM CFGs, re_pipeline)
 git clone https://github.com/Nicholas-Michael-Kloster/ablation.git && cd ablation
-pytest tests/test_session104_tool_gaps.py
+pytest tests/test_session106_tool_gaps.py
 
 # 3. Verify the zero-dependency Operational Metacognition gate (Python / C99 / Rust)
 git clone https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate.git && cd zoe-metacog-gate
