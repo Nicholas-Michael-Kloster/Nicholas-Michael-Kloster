@@ -18,7 +18,9 @@
 <a href="https://www.nuclide-research.com/zoe"><code>E:\ Zoe 9-Sis</code></a> ·
 <a href="https://www.nuclide-research.com/research"><code>F:\ 39 Papers</code></a> ·
 <a href="https://www.nuclide-research.com/equations"><code>G:\ 17 Equations</code></a> ·
-<a href="https://www.nuclide-research.com/evidence"><code>H:\ Evidence</code></a>
+<a href="https://www.nuclide-research.com/evidence"><code>H:\ Evidence</code></a> ·
+<a href="https://www.nuclide-research.com/certifications"><code>K:\ 126+ Certs</code></a> ·
+<a href="https://papers.nuclide-research.com/"><code>Google Scholar Archive</code></a>
 </p>
 
 <p>
@@ -89,6 +91,7 @@ Nothing is for sale; all 34 public repositories are open on GitHub to inspect, a
 | Repository | Scope | Verified Highlights |
 | :--- | :--- | :--- |
 | **[research-papers](https://github.com/Nicholas-Michael-Kloster/research-papers)** | Complete 39-monograph archive (`#01` - `#39`) with PDFs, LaTeX sources, and SHA-256 verification checksums | Includes Paper `#26` (`91.26%` min-cut), [Paper `#27`](https://github.com/Nicholas-Michael-Kloster/research-papers/blob/main/papers/27-nistir-8367-fuzzy-trace-operational-metacognition.pdf) (NISTIR 8367 Fuzzy-Trace), Paper `#28` (16-theorem Information Geometry), `#22`-`#25` visual editions |
+| **[papers-nuclide-research](https://github.com/Nicholas-Michael-Kloster/papers-nuclide-research)** | Academic Google Scholar & Entity Graph archive live at [papers.nuclide-research.com](https://papers.nuclide-research.com/) | All 39 unique papers with Highwire Press `citation_*` metadata, Schema.org `ScholarlyArticle` JSON-LD, 39 direct searchable `< 5 MB` PDFs, `sitemap.xml` (`79` URLs), and `SHA256SUMS.papers` |
 | **[fieldglass](https://github.com/Nicholas-Michael-Kloster/fieldglass)** | GPS-scrubbed optical specimen and focus-stacking tomography instrument | Kloster `A_tau(p)` focus curves, 4K focus plates, vector SVG plates, and 2x4 tactile Braille output |
 | **[graphics-environment-manager](https://github.com/Nicholas-Michael-Kloster/graphics-environment-manager)** | Modernized GEM Spatial IR and signed little-endian VDI metafile graphical execution SDK (GTK/Cairo) | `gem_stress` `65/65`, `gtk_stress` `36/36`, `installer_stress` `3/3`, `desktop_input_stress` `1/1` |
 
@@ -132,7 +135,10 @@ pytest
 
 <p align="center">
 <b><code>J:\SOCIALS.ACC</code>:</b>
-<a href="https://www.nuclide-research.com/">nuclide-research.com</a> ·
+<a href="https://www.nuclide-research.com/">www.nuclide-research.com</a> ·
+<a href="https://papers.nuclide-research.com/">papers.nuclide-research.com</a> ·
+<a href="https://www.nuclide-research.com/papers">Native 39-Paper Directory</a> ·
+<a href="https://www.nuclide-research.com/certifications">126+ Certifications (K:)</a> ·
 <a href="https://x.com/nicholasplus">X (@nicholasplus)</a> ·
 <a href="https://medium.com/@zellkernel">Medium (@zellkernel)</a> ·
 <a href="https://www.instagram.com/nuclideresearch/">Instagram (@nuclideresearch)</a> ·
