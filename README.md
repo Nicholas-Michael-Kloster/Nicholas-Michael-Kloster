@@ -8,4 +8,4 @@ Independent researcher at [Nuclide Research](https://www.nuclide-research.com) w
 - **[zoe-metacog-gate](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate)** - Zero-dependency Python, C99, and Rust uncertainty gating library
 - **[SafeConvert](https://github.com/Nicholas-Michael-Kloster/SafeConvert)** - Offline personal-safety and unit-conversion utility
 
-Website: [nuclide-research.com](https://www.nuclide-research.com) · Papers: [papers.nuclide-research.com](https://papers.nuclide-research.com) · Contact: `nicholas.kloster@nuclide-research.com`
+Website: [nuclide-research.com](https://www.nuclide-research.com) · Papers: [papers.nuclide-research.com](https://papers.nuclide-research.com) · Contact: `nicholas@nuclide-research.com`
